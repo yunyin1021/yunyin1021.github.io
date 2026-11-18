@@ -1,0 +1,101 @@
+[
+  {
+    "id": "e063",
+    "name": "BIMSA",
+    "kind": "organization",
+    "description": "",
+    "resources": [
+      {
+        "id": "r074",
+        "title": {
+          "zh": "学术活动总览",
+          "en": "Academic Activities"
+        },
+        "url": "https://bimsa.net/web/activities.html",
+        "types": [
+          "platform"
+        ],
+        "subjects": [],
+        "courses": [],
+        "note": "",
+        "description": {
+          "zh": "跨学期检索课程、研讨班、讲座等学术活动，直达活动主页及已公开的讲义、回放。",
+          "en": "Search courses, seminars and other academic activities across semesters, with links to activity pages and available notes and recordings."
+        }
+      },
+      {
+        "id": "r072",
+        "title": {
+          "zh": "历年课程信息",
+          "en": "Course Information Archive"
+        },
+        "url": "https://www.bimsa.cn/research/course/index.html",
+        "types": [
+          "platform"
+        ],
+        "subjects": [],
+        "courses": [],
+        "note": {
+          "zh": "此入口打开的是课程信息页，主要提供授课安排、讲授内容、前置要求及参考书等信息。查找讲义或录课回放，可将详情页地址末尾的课程代码填入 `https://bimsa.net/activity/课程代码/`，访问对应课程主页。需要注意**有对应主页并不代表一定有公开的讲义或视频。**",
+          "en": "This entry opens course information pages, mainly providing schedules, topics, prerequisites and references. To find notes or lecture recordings, insert the course code at the end of the detail-page address into `https://bimsa.net/activity/COURSE_CODE/` to visit the corresponding course homepage. Please note: **a course homepage does not necessarily provide public notes or videos.**"
+        },
+        "description": {
+          "zh": "按学期浏览、检索课程信息。",
+          "en": "Browse and search course information by semester."
+        }
+      },
+      {
+        "id": "r073",
+        "title": {
+          "zh": "当期课程",
+          "en": "Current Courses"
+        },
+        "url": "https://bimsa.net/course.php",
+        "types": [
+          "platform"
+        ],
+        "subjects": [],
+        "courses": [],
+        "note": "",
+        "description": {
+          "zh": "查看当期课程安排，直达课程主页。",
+          "en": "View current course schedules and open course homepages."
+        }
+      }
+    ],
+    "note": "",
+    "logo": "assets/bookmark-icons/bimsa-emblem.png",
+    "channels": [
+      {
+        "kind": "website",
+        "label": {
+          "zh": "官网",
+          "en": "Website"
+        },
+        "url": "https://www.bimsa.cn/"
+      },
+      {
+        "kind": "bilibili",
+        "label": {
+          "zh": "B站",
+          "en": "bilibili"
+        },
+        "url": "https://space.bilibili.com/677074443"
+      },
+      {
+        "kind": "wechat",
+        "label": {
+          "zh": "微信公众号",
+          "en": "WeChat"
+        },
+        "accountName": "北京雁栖湖应用数学研究院",
+        "url": "",
+        "qr": ""
+      }
+    ],
+    "fullName": {
+      "zh": "北京雁栖湖应用数学研究院",
+      "en": "Beijing Institute of Mathematical Sciences and Applications"
+    }
+  }
+]

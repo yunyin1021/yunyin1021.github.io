@@ -62,14 +62,23 @@ window.SITE_CONFIG = {
   "workshop": [
   {
     "title": {
-      "zh": "在线绘图编辑器",
-      "en": "Online Diagram Editor"
+      "zh": "TikZ 绘图工具",
+      "en": "TikZ Diagram Tools"
     },
     "description": {
-      "zh": "在浏览器中使用的数学绘图工具。",
-      "en": "A browser-based tool for mathematical diagrams."
+      "zh": "用于数学图形与交换图的可视化绘图工具，提供网页版与 TikZStudio 软件版。",
+      "en": "Visual tools for mathematical figures and commutative diagrams, available in the browser and as the TikZStudio desktop app."
     },
-    "url": "tikz/index.html"
+    "links": [
+      {
+        "label": {"zh": "网页版", "en": "Web version"},
+        "url": "tikz/index.html"
+      },
+      {
+        "label": {"zh": "软件版 · GitHub", "en": "Desktop app · GitHub"},
+        "url": "https://github.com/yunyin1021/TikZStudio"
+      }
+    ]
   }
   ],
   "mottos": [

@@ -6,3 +6,5 @@
 .quote .motto-author{min-height:1.7em}
 .quote-fading{opacity:0}
 @media(prefers-reduced-motion:reduce){.quote{transition:none}}
+
+body[data-page=workshop] .workshop-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}body[data-page=workshop] .workshop-actions a{display:inline-flex;align-items:center;padding:9px 17px;background:#243e5b99;border:1px solid #b1cfea50;border-radius:5px;color:#dfedfb;font-size:13px;text-decoration:none}body[data-page=workshop] .workshop-actions a:hover{background:#345779;border-color:#b7d9ff88}
