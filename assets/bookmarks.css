@@ -47,3 +47,12 @@ body[data-page=bookmarks] .detail>h1{font:600 32px/1.4 -apple-system,BlinkMacSys
 }
 
 .bm-resource-link{display:inline-flex;align-items:center;gap:8px;max-width:100%;min-height:32px;padding:4px 0;margin:-4px 0;border-radius:3px;cursor:pointer}.bm-resource-title{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;text-decoration-color:#a9cde985;transition:text-decoration-color .15s,color .15s}.bm-external-icon{flex:0 0 14px;width:14px;height:14px;color:#a9cde9;transition:color .15s,transform .15s}.bm-resource-link:hover .bm-resource-title{color:#f3f9ff;text-decoration-color:#e0f1ff}.bm-resource-link:hover .bm-external-icon{color:#e0f1ff;transform:translate(1px,-1px)}.bm-resource-link:focus-visible{outline:2px solid #b5d8fb;outline-offset:4px}.bm-resource-link:active{background:#b1d5f012}@media(prefers-reduced-motion:reduce){.bm-resource-title,.bm-external-icon{transition:none}.bm-resource-link:hover .bm-external-icon{transform:none}}
+
+/* A quieter serif descriptor keeps the scholar's name prominent. */
+.bm-scholar-suffix{font-family:"Songti SC","STSong","Noto Serif CJK SC",Georgia,serif;font-size:.8em;font-weight:400;letter-spacing:.035em;color:#bfd0e3;display:inline-block;max-width:100%;vertical-align:baseline}
+
+/* Secondary scholar identity and quiet editing date in the detail corner. */
+.bm-school{font-size:14px;line-height:1.6;color:#b9cfe3;margin:7px 0 0;overflow-wrap:anywhere}
+.bm-dialog-meta{display:flex;flex:0 0 auto;justify-content:flex-end;align-items:center;gap:0;margin:0;padding:0 28px 12px;border:0;font:400 12px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:0;color:#93abc3;text-align:right}
+.bm-dialog-meta time{font-variant-numeric:tabular-nums}
+@media(max-width:640px){.bm-dialog-meta{padding:0 18px 12px}.bm-school{font-size:13px}}

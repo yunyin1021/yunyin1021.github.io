@@ -10,16 +10,21 @@
   const tr = (zh, en) => lang === 'zh' ? zh : en;
   // Text fields accept either a string or {"zh": "...", "en": "..."}.
   const local = value => typeof value === 'string' ? value : value?.[lang] || value?.zh || value?.en || '';
+  // Keep only the person's name in the data; apply the shared heading here.
+  const entryTitle = entry => local(entry.name) + (entry.kind === 'person' ? tr(' 学术主页', ' Academic Homepage') : '');
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const safeURL = value => {try {return ['https:', 'http:'].includes(new URL(value).protocol) ? value : '';} catch {return '';}};
   const assetURL = value => {try {return ['https:', 'http:'].includes(new URL(value, location.href).protocol) ? value : '';} catch {return '';}};
   // Only inline code and emphasis are supported; HTML is always escaped first.
   const inline = value => esc(value).replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  const entryHeading = entry => entry.kind === 'person'
+    ? `<span class="bm-scholar-name">${esc(local(entry.name))}</span> <span class="bm-scholar-suffix">${tr('学术主页', 'Academic Homepage')}</span>`
+    : esc(local(entry.name));
   const typeName = value => types[value]?.[lang === 'zh' ? 0 : 1] || value;
   const subjectName = value => lang === 'zh' ? value : subjects[value] || value;
 
   function eligible(entry, resource) {
-    const haystack = JSON.stringify([entry.name, entry.fullName, entry.description, entry.note, resource.title, resource.url, resource.description, resource.note, resource.courses, resource.subjects, resource.subjects.map(s => subjects[s]), resource.types.map(t => types[t])]).toLocaleLowerCase();
+    const haystack = JSON.stringify([entry.name, entryTitle(entry), entry.fullName, entry.school, entry.description, entry.note, resource.title, resource.url, resource.description, resource.note, resource.courses, resource.subjects, resource.subjects.map(s => subjects[s]), resource.types.map(t => types[t])]).toLocaleLowerCase();
     return (!type || resource.types.includes(type)) && [...tags].every(t => resource.subjects.includes(t)) && query.toLocaleLowerCase().trim().split(/\s+/).every(word => haystack.includes(word));
   }
 
@@ -99,6 +104,18 @@
     }).join('')}</div>` : '';
   }
 
+  function schoolView(entry) {
+    const school = entry.kind === 'person' ? local(entry.school).trim() : '';
+    return school ? `<p class="bm-school">${esc(school)}</p>` : '';
+  }
+
+  function editedView(entry) {
+    const date = typeof entry.editedAt === 'string' ? entry.editedAt : '';
+    return /^\d{4}-\d{2}-\d{2}$/.test(date)
+      ? `<footer class="bm-dialog-meta"><span>${tr('编辑时间', 'Edited')}：<time datetime="${esc(date)}">${esc(date)}</time></span></footer>`
+      : '';
+  }
+
   // A single native dialog keeps the card grid still and the background inert.
   function openEntry(entry, resources, trigger) {
     activeDialog?.close();
@@ -106,8 +123,8 @@
     dialog.id = 'bm-entry-dialog';
     dialog.className = 'bm-dialog';
     dialog.setAttribute('aria-labelledby', 'bm-entry-title');
-    dialog.innerHTML = `<header class="bm-dialog-header"><div class="bm-dialog-heading"><div class="bm-card-titles"><h2 id="bm-entry-title" tabindex="-1">${esc(local(entry.name))}</h2>${local(entry.fullName).trim() ? `<p class="bm-full-name">${esc(local(entry.fullName))}</p>` : ''}</div>${assetURL(entry.logo) ? `<img class="bm-logo" src="${esc(entry.logo)}" alt="" width="64" height="64">` : ''}</div><button class="bm-dialog-close" type="button" aria-label="${tr('关闭','Close')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></header>
-      <div class="bm-dialog-body">${channelsView(entry)}${wechatView(entry)}${noteBlock(entry.note)}<div class="bm-resource-list">${resources.map(resourceView).join('')}</div></div>`;
+    dialog.innerHTML = `<header class="bm-dialog-header"><div class="bm-dialog-heading"><div class="bm-card-titles"><h2 id="bm-entry-title" tabindex="-1">${entryHeading(entry)}</h2>${schoolView(entry)}${local(entry.fullName).trim() ? `<p class="bm-full-name">${esc(local(entry.fullName))}</p>` : ''}</div>${assetURL(entry.logo) ? `<img class="bm-logo" src="${esc(entry.logo)}" alt="" width="64" height="64">` : ''}</div><button class="bm-dialog-close" type="button" aria-label="${tr('关闭','Close')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></header>
+      <div class="bm-dialog-body">${channelsView(entry)}${wechatView(entry)}${noteBlock(entry.note)}<div class="bm-resource-list">${resources.map(resourceView).join('')}</div></div>${editedView(entry)}`;
     const scrollX = window.scrollX, scrollY = window.scrollY;
     const previousBodyStyle = document.body.getAttribute('style');
     const previousHtmlStyle = document.documentElement.getAttribute('style');
@@ -176,7 +193,7 @@
     const count = matched.reduce((sum, item) => sum + item.resources.length, 0);
     document.querySelector('#bm-count').textContent = tr(`${matched.length} 组收藏 · ${count} 个链接`, `${matched.length} collections · ${count} links`);
     document.querySelector('#bm-results').innerHTML = matched.map(({entry, resources}) => `<article class="bm-card" data-entry="${esc(entry.id)}"><div class="bm-card-body">
-      <div class="bm-card-heading"><div class="bm-card-titles"><p class="bm-category-name">${tr(...({person:['人物收藏','PEOPLE'],organization:['机构收藏','ORGANIZATIONS'],tool:['工具收藏','TOOLS']}[entry.kind] || ['网站收藏','WEBSITES']))}</p><h2><button type="button" class="bm-card-trigger" aria-haspopup="dialog" aria-label="${esc(tr('查看','View ') + local(entry.name) + tr('的链接',' links'))}">${esc(local(entry.name))}</button></h2>${local(entry.fullName).trim() ? `<p class="bm-full-name">${esc(local(entry.fullName))}</p>` : ''}</div>${assetURL(entry.logo) ? `<img class="bm-logo" src="${esc(entry.logo)}" alt="${esc(local(entry.name))}" width="64" height="64">` : ''}</div>
+      <div class="bm-card-heading"><div class="bm-card-titles"><p class="bm-category-name">${tr(...({person:['学者索引','SCHOLAR INDEX'],organization:['机构收藏','ORGANIZATIONS'],tool:['工具收藏','TOOLS']}[entry.kind] || ['网站收藏','WEBSITES']))}</p><h2><button type="button" class="bm-card-trigger" aria-haspopup="dialog" aria-label="${esc(tr('查看','View ') + entryTitle(entry) + tr('的链接',' links'))}">${entryHeading(entry)}</button></h2>${local(entry.fullName).trim() ? `<p class="bm-full-name">${esc(local(entry.fullName))}</p>` : ''}</div>${assetURL(entry.logo) ? `<img class="bm-logo" src="${esc(entry.logo)}" alt="${esc(entryTitle(entry))}" width="64" height="64">` : ''}</div>
       <div class="bm-card-bottom"><div class="bm-tags">${[...new Set(resources.flatMap(resource => resource.types))].map(t => `<span>${esc(typeName(t))}</span>`).join('')}</div><span class="bm-card-end"><span class="bm-card-count">${resources.length} ${tr('个链接','links')}</span><span class="bm-card-action" aria-hidden="true">${tr('查看链接','View links')} <span class="bm-card-arrow">→</span></span></span></div>
       </div></article>`).join('') || `<div class="bm-empty">${tr('没有匹配项，请减少筛选条件。','No matches. Try fewer filters.')}</div>`;
     document.querySelectorAll('.bm-card-trigger').forEach(button => button.onclick = () => {

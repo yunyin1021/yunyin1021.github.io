@@ -97,5 +97,301 @@
       "zh": "北京雁栖湖应用数学研究院",
       "en": "Beijing Institute of Mathematical Sciences and Applications"
     }
+  },
+  {
+    "id": "e035",
+    "name": "孙天阳",
+    "kind": "person",
+    "description": "",
+    "resources": [
+      {
+        "id": "r041",
+        "title": "孙天阳的笔记空间",
+        "url": "https://tysunseven.github.io/",
+        "types": [
+          "person",
+          "notes"
+        ],
+        "subjects": [],
+        "courses": [],
+        "note": "",
+        "description": ""
+      }
+    ],
+    "note": "",
+    "school": "",
+    "editedAt": "2026-12-11"
+  },
+  {
+    "id": "e036",
+    "name": "刘思齐",
+    "kind": "person",
+    "description": "",
+    "resources": [
+      {
+        "id": "r042",
+        "title": "清华-刘思齐老师的b站",
+        "url": "https://space.bilibili.com/85657899?spm_id_from=333.337.0.0",
+        "types": [
+          "person",
+          "video"
+        ],
+        "subjects": [],
+        "courses": [],
+        "note": "",
+        "description": ""
+      }
+    ],
+    "note": "",
+    "school": {
+      "zh": "清华大学",
+      "en": "Tsinghua University"
+    },
+    "editedAt": "2026-12-11"
+  },
+  {
+    "id": "e042",
+    "name": "王作勤",
+    "kind": "person",
+    "description": "",
+    "resources": [
+      {
+        "id": "r049",
+        "title": "中科大-王作勤老师主页",
+        "url": "http://staff.ustc.edu.cn/~wangzuoq/Courses/",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": [],
+        "note": "",
+        "description": ""
+      }
+    ],
+    "note": "",
+    "school": {
+      "zh": "中国科学技术大学",
+      "en": "University of Science and Technology of China"
+    },
+    "editedAt": "2026-12-11"
+  },
+  {
+    "id": "e053",
+    "name": "J. S. Milne",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "resources": [
+      {
+        "id": "r061",
+        "title": {
+          "zh": "课程讲义",
+          "en": "Course Notes"
+        },
+        "url": "https://jmilne.org/math/CourseNotes/",
+        "description": "",
+        "note": "",
+        "types": [
+          "person",
+          "notes"
+        ],
+        "subjects": [
+          "代数学",
+          "代数几何"
+        ],
+        "courses": []
+      }
+    ],
+    "school": "",
+    "editedAt": "2026-12-11"
+  },
+  {
+    "id": "e-mineru",
+    "name": "MinerU",
+    "kind": "tool",
+    "description": {
+      "zh": "扫描版文档识别与解析工具。",
+      "en": "OCR and parsing for scanned documents."
+    },
+    "note": "",
+    "resources": [
+      {
+        "id": "r-mineru-extractor",
+        "title": {
+          "zh": "扫描文档识别",
+          "en": "Scanned Document OCR"
+        },
+        "url": "https://mineru.net/OpenSourceTools/Extractor",
+        "description": {
+          "zh": "识别扫描版 PDF、图片中的文字、公式与表格，转为 Markdown 等可编辑内容。",
+          "en": "Recognize text, formulas and tables in scanned PDFs and images, and convert them to editable content such as Markdown."
+        },
+        "note": "",
+        "types": [
+          "tool"
+        ],
+        "subjects": [],
+        "courses": []
+      },
+      {
+        "id": "r-mineru-project",
+        "title": {
+          "zh": "开源项目与使用说明",
+          "en": "Open-source Project & Documentation"
+        },
+        "url": "https://github.com/opendatalab/MinerU",
+        "description": {
+          "zh": "查看项目介绍、使用说明及本地部署方法。",
+          "en": "Project information, documentation and local deployment instructions."
+        },
+        "note": "",
+        "types": [
+          "tool"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e-annas-archive",
+    "name": {
+      "zh": "安娜的档案",
+      "en": "Anna’s Archive"
+    },
+    "kind": "website",
+    "description": {
+      "zh": "图书与论文检索。",
+      "en": "Search for books and research papers."
+    },
+    "note": "",
+    "resources": [
+      {
+        "id": "r-anna-search",
+        "title": {
+          "zh": "图书与论文检索",
+          "en": "Book & Paper Search"
+        },
+        "url": "https://zh.annas-archive.gl/",
+        "description": {
+          "zh": "检索图书、论文及相关文献记录。",
+          "en": "Search books, research papers and bibliographic records."
+        },
+        "note": {
+          "zh": "此地址属于项目公布的官方镜像，域名可能调整。镜像名单见下方说明；主站不可访问时，可查看站外公告。",
+          "en": "This address is listed as an official mirror, but domains can change. See the mirror list below, or consult the off-site announcements if the site is unavailable."
+        },
+        "types": [
+          "platform"
+        ],
+        "subjects": [],
+        "courses": []
+      },
+      {
+        "id": "r-anna-mirrors",
+        "title": {
+          "zh": "官方镜像说明",
+          "en": "Official Mirror Information"
+        },
+        "url": "https://zh.annas-archive.gl/faq",
+        "description": {
+          "zh": "查看 FAQ 中的官方镜像名单与项目说明。",
+          "en": "The project FAQ lists official mirrors and project information."
+        },
+        "note": "",
+        "types": [
+          "platform"
+        ],
+        "subjects": [],
+        "courses": []
+      },
+      {
+        "id": "r-anna-announcements",
+        "title": {
+          "zh": "项目公告 · Reddit",
+          "en": "Project Announcements · Reddit"
+        },
+        "url": "https://www.reddit.com/user/AnnaArchivist/",
+        "description": {
+          "zh": "官网 FAQ 指向的项目账号，可查看站点动态与访问公告。",
+          "en": "The project account linked from the official FAQ, with site updates and announcements."
+        },
+        "note": "",
+        "types": [
+          "platform"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e-z-library",
+    "name": "Z-Library",
+    "kind": "website",
+    "description": {
+      "zh": "电子书与学术资料检索。",
+      "en": "Search for ebooks and academic publications."
+    },
+    "note": "",
+    "resources": [
+      {
+        "id": "r-zlib-published",
+        "title": {
+          "zh": "官方公布入口",
+          "en": "Officially Published Address"
+        },
+        "url": "https://z-lib.sk/",
+        "description": {
+          "zh": "官方账号公布的图书检索入口。",
+          "en": "Book search at the address published by the project account."
+        },
+        "note": {
+          "zh": "域名及访问状态可能变化，最新地址以官方公告为准。",
+          "en": "Domains and availability may change. Consult the official announcements for current addresses."
+        },
+        "types": [
+          "platform"
+        ],
+        "subjects": [],
+        "courses": []
+      },
+      {
+        "id": "r-zlib-original",
+        "title": {
+          "zh": "原收藏入口 · z-lib.by",
+          "en": "Saved Address · z-lib.by"
+        },
+        "url": "https://z-lib.by/",
+        "description": {
+          "zh": "保留的原收藏网址；无法保证持续可用或自动跳转。",
+          "en": "The previously saved address; continued availability or automatic redirection is not guaranteed."
+        },
+        "note": "",
+        "types": [
+          "platform"
+        ],
+        "subjects": [],
+        "courses": []
+      },
+      {
+        "id": "r-zlib-announcements",
+        "title": {
+          "zh": "官方公告 · Mastodon",
+          "en": "Official Announcements · Mastodon"
+        },
+        "url": "https://mastodon.social/@Z_Lib_official",
+        "description": {
+          "zh": "查看项目动态、域名调整及访问公告。",
+          "en": "Project updates, domain changes and access announcements."
+        },
+        "note": "",
+        "types": [
+          "platform"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
   }
 ]
