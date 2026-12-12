@@ -13,7 +13,7 @@
   // Keep only the person's name in the data; apply the shared heading here.
   const entryTitle = entry => local(entry.name) + (entry.kind === 'person' ? tr(' 学术主页', ' Academic Homepage') : '');
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const safeURL = value => {try {return ['https:', 'http:'].includes(new URL(value).protocol) ? value : '';} catch {return '';}};
+  const safeURL = value => {if (typeof value !== 'string' || !value.trim()) return ''; try {return ['https:', 'http:'].includes(new URL(value, location.href).protocol) ? value : '';} catch {return '';}};
   const assetURL = value => {try {return ['https:', 'http:'].includes(new URL(value, location.href).protocol) ? value : '';} catch {return '';}};
   // Only inline code and emphasis are supported; HTML is always escaped first.
   const inline = value => esc(value).replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');

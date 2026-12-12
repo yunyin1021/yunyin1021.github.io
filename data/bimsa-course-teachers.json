@@ -1,0 +1,5092 @@
+{
+  "updated": "2026-12-13",
+  "source": "https://bimsa.net/web/activities.html",
+  "teachers": {
+    "Recdevinthrgra1": [
+      {
+        "en": "Luis Apolo",
+        "zh": "Luis Apolo"
+      }
+    ],
+    "ForSemofProLan3": [
+      {
+        "en": "Hanru Jiang",
+        "zh": "蒋瀚如"
+      }
+    ],
+    "HeakerandfunineIV": [
+      {
+        "en": "Qi Hou",
+        "zh": "侯琦"
+      }
+    ],
+    "AlgofTenNetrep1": [
+      {
+        "en": "Song Cheng",
+        "zh": "程嵩"
+      }
+    ],
+    "ModFouAna": [
+      {
+        "en": "Mahdi Hormozi",
+        "zh": "Mahdi Hormozi"
+      }
+    ],
+    "AgeforFin": [
+      {
+        "en": "Ruize Gao",
+        "zh": "高瑞泽"
+      }
+    ],
+    "TheofQuaInf": [
+      {
+        "en": "Meng Cao",
+        "zh": "曹萌"
+      }
+    ],
+    "Modspaofvecbuncurcas": [
+      {
+        "en": "Jianping Wang",
+        "zh": "汪建平"
+      }
+    ],
+    "Phydeeleametandapp": [
+      {
+        "en": "Fansheng Xiong",
+        "zh": "熊繁升"
+      }
+    ],
+    "FrosublatintencatII": [
+      {
+        "en": "Sebastien Palcoux",
+        "zh": "Sebastien Palcoux"
+      }
+    ],
+    "MulAnaforStoDyn": [
+      {
+        "en": "Qi Zhang",
+        "zh": "张琦"
+      }
+    ],
+    "Theineofphylaw": [
+      {
+        "en": "Laurentiu Rodina",
+        "zh": "Laurentiu Rodina"
+      }
+    ],
+    "Inttounifloandapp": [
+      {
+        "en": "Taiwang Deng",
+        "zh": "邓太旺"
+      }
+    ],
+    "MatAIEF": [
+      {
+        "en": "Yajuan Wang",
+        "zh": "王亚娟"
+      }
+    ],
+    "InsModSpaandHilSchofPoi": [
+      {
+        "en": "Yuuji Tanaka",
+        "zh": "田中祐二"
+      }
+    ],
+    "TopinAriSta": [
+      {
+        "en": "Xiuwu Zhu",
+        "zh": "朱秀武"
+      }
+    ],
+    "TopinInt": [
+      {
+        "en": "Peter Koroteev",
+        "zh": "Peter Koroteev"
+      }
+    ],
+    "QuaInfandComThe": [
+      {
+        "en": "Alireza Akbari",
+        "zh": "Alireza Akbari"
+      }
+    ],
+    "SpeSeqAlgTop": [
+      {
+        "en": "Zheyan Wan",
+        "zh": "万喆彦"
+      }
+    ],
+    "QuaInfMatPri": [
+      {
+        "en": "Jinsong Wu",
+        "zh": "吴劲松"
+      }
+    ],
+    "StaLeaforGenandBio": [
+      {
+        "en": "Dengcheng Yang",
+        "zh": "杨登程"
+      }
+    ],
+    "AI-MatRes": [
+      {
+        "en": "Ce Shen",
+        "zh": "沈策"
+      }
+    ],
+    "ProandStaInf": [
+      {
+        "en": "Jahed Abedi",
+        "zh": "Jahed Abedi"
+      }
+    ],
+    "PhyFluMec": [
+      {
+        "en": "Cunbiao Lee",
+        "zh": "李存标"
+      }
+    ],
+    "Inttocomhomthe": [
+      {
+        "en": "Jie Wu",
+        "zh": "吴杰"
+      }
+    ],
+    "IntTheandEnuGeo": [
+      {
+        "en": "Yuxiang Liu",
+        "zh": "柳宇翔"
+      }
+    ],
+    "IsoCryandQuaAlg": [
+      {
+        "en": "Peigen Li",
+        "zh": "李培根"
+      }
+    ],
+    "InttoTopQuaCom": [
+      {
+        "en": "Hao Dai",
+        "zh": "代昊"
+      }
+    ],
+    "InttoAppHigBioDatAnaII": [
+      {
+        "en": "Ang Dong",
+        "zh": "董昂"
+      }
+    ],
+    "Topinautfor": [
+      {
+        "en": "Sergey Oblezin",
+        "zh": "Sergey Oblezin"
+      }
+    ],
+    "Obsquamecthratoandpho1": [
+      {
+        "en": "Jiehang Zhang",
+        "zh": "张颉颃"
+      }
+    ],
+    "TopinCom": [
+      {
+        "en": "Benjamin Sudakov",
+        "zh": "Benjamin Sudakov"
+      }
+    ],
+    "BCDF2": [
+      {
+        "en": "Ke Tang",
+        "zh": "汤珂"
+      }
+    ],
+    "ConAna": [
+      {
+        "en": "Axel Turnquist",
+        "zh": "Axel Turnquist"
+      }
+    ],
+    "SemGeo": [
+      {
+        "en": "Puskar Mondal",
+        "zh": "Puskar Mondal"
+      }
+    ],
+    "PolOpt": [
+      {
+        "en": "Tobias Metzlaff",
+        "zh": "Tobias Metzlaff"
+      }
+    ],
+    "InttoSelThe": [
+      {
+        "en": "Alejandro Torres-Orjuela",
+        "zh": "Alejandro Torres-Orjuela"
+      }
+    ],
+    "Diethefroclatopri": [
+      {
+        "en": "Yong-Suk Moon",
+        "zh": "Yong-Suk Moon"
+      }
+    ],
+    "LinRepoffingroovedifchaII": [
+      {
+        "en": "Kun Zhou",
+        "zh": "周坤"
+      }
+    ],
+    "InttoHomAlg": [
+      {
+        "en": "Sergei Ivanov",
+        "zh": "Sergei Ivanov"
+      }
+    ],
+    "NeuOrdDifEqu": [
+      {
+        "en": "Tahereh Eftekhari",
+        "zh": "Tahereh Eftekhari"
+      }
+    ],
+    "AsyandSpeFun": [
+      {
+        "en": "Cezar Lupu",
+        "zh": "Cezar Lupu"
+      }
+    ],
+    "Heakerandres": [
+      {
+        "en": "Xinxing Tang",
+        "zh": "唐鑫星"
+      }
+    ],
+    "Topofsollatmodandconfiethe": [
+      {
+        "en": "Takashi Takebe",
+        "zh": "武部尚志"
+      }
+    ],
+    "AIAgeforSciCom": [
+      {
+        "en": "Wuyue Yang",
+        "zh": "杨武岳"
+      }
+    ],
+    "Datstrandalg": [
+      {
+        "en": "Miao He",
+        "zh": "何苗"
+      }
+    ],
+    "LogandTorMetinBirGeo": [
+      {
+        "en": "Santai Qu",
+        "zh": "曲三太"
+      }
+    ],
+    "GeoandEntofMulQuaSys": [
+      {
+        "en": "Bowen Shi",
+        "zh": "时博文"
+      }
+    ],
+    "SpeTopinCry202Aut00": [
+      {
+        "en": "Bei Liang",
+        "zh": "梁蓓"
+      }
+    ],
+    "Logandcom": [
+      {
+        "en": "Wenjuan Li",
+        "zh": "李文娟"
+      }
+    ],
+    "PoiGeoofQuiVarComandNon": [
+      {
+        "en": "Semen Artamonov",
+        "zh": "Semen Artamonov"
+      }
+    ],
+    "LecongeoreptheI1": [
+      {
+        "en": "Tao Su",
+        "zh": "苏桃"
+      }
+    ],
+    "supergeometry": [
+      {
+        "en": "Arkady Vaintrob",
+        "zh": "Arkady Vaintrob"
+      }
+    ],
+    "GrastaAnemedisinnondatana": [
+      {
+        "en": "Rongling Wu",
+        "zh": "邬荣领"
+      }
+    ],
+    "HanPytforAgeSys": [
+      {
+        "en": "Dongbo Shi",
+        "zh": "史冬波"
+      }
+    ],
+    "KPZequandintparsys": [
+      {
+        "en": "Tadahisa Funaki",
+        "zh": "舟木 直久"
+      }
+    ],
+    "DonandGrothe": [
+      {
+        "en": "Artan Sheshmani",
+        "zh": "Artan Sheshmani"
+      }
+    ],
+    "QuaGroandQuaSymPai": [
+      {
+        "en": "Bart Vlaar",
+        "zh": "Bart Vlaar"
+      }
+    ],
+    "AdvQuaFieTheGeoofthegaufie2826Fal": [
+      {
+        "en": "Pavel Wiegmann",
+        "zh": "Pavel Wiegmann"
+      }
+    ],
+    "QuaFieonaLatIIAAdvApp": [
+      {
+        "en": "Aleksandr Molochkov",
+        "zh": "Aleksandr Molochkov"
+      }
+    ],
+    "AninttotheBerprolin": [
+      {
+        "en": "Arnaud Plessis",
+        "zh": "Arnaud Plessis"
+      }
+    ],
+    "Modscicomfordifequ": [
+      {
+        "en": "Hamid Mofidi",
+        "zh": "Hamid Mofidi"
+      }
+    ],
+    "SemAnaandQuaCha": [
+      {
+        "en": "Bowen Zhao",
+        "zh": "赵博文"
+      }
+    ],
+    "Furtopingeorepthe": [
+      {
+        "en": "Alexei Latyntsev",
+        "zh": "Alexei Latyntsev"
+      }
+    ],
+    "OrtPolRanMatandIntSys": [
+      {
+        "en": "Li Wang",
+        "zh": "王丽"
+      }
+    ],
+    "EngBasforMat": [
+      {
+        "en": "Xiaoming Zhang",
+        "zh": "Xiaoming Zhang"
+      }
+    ],
+    "InttoGenRel": [
+      {
+        "en": "Yongtao Guan",
+        "zh": "关永涛"
+      }
+    ],
+    "Inttotopfiethe": [
+      {
+        "en": "Yilong Wang",
+        "zh": "王亦龙"
+      }
+    ],
+    "Symfunandvermod": [
+      {
+        "en": "Andrii Liashyk",
+        "zh": "Andrii Liashyk"
+      }
+    ],
+    "TorGeo": [
+      {
+        "en": "Erik Paemurru",
+        "zh": "Erik Paemurru"
+      }
+    ],
+    "ReptheofaffLiealg": [
+      {
+        "en": "Yevgen Makedonskyi",
+        "zh": "Yevgen Makedonskyi"
+      }
+    ],
+    "TheofDifEquPfaequandapp": [
+      {
+        "en": "Andrey Tsiganov",
+        "zh": "Andrey Tsiganov"
+      }
+    ],
+    "Anacom": [
+      {
+        "en": "Ruijie Xu",
+        "zh": "许睿捷"
+      }
+    ],
+    "TriCatandDerCat": [
+      {
+        "en": "Ping He",
+        "zh": "何平"
+      }
+    ],
+    "ToponAutL-fI": [
+      {
+        "en": "Dongming She",
+        "zh": "佘东明"
+      }
+    ],
+    "MatStaI": [
+      {
+        "en": "Sixu Liu",
+        "zh": "刘思序"
+      }
+    ],
+    "Theevotheofpoltra-II": [
+      {
+        "en": "Qi Wu",
+        "zh": "吴琦"
+      }
+    ],
+    "3Dmanifoldtopo": [
+      {
+        "en": "Fengchun Lei",
+        "zh": "雷逢春"
+      }
+    ],
+    "GrometinclaintsysII": [
+      {
+        "en": "Ivan Sechin",
+        "zh": "Ivan Sechin"
+      }
+    ],
+    "TheofOpeAlgIII": [
+      {
+        "en": "Linzhe Huang",
+        "zh": "黄林哲"
+      }
+    ],
+    "Froquatoptoclageo": [
+      {
+        "en": "Shuang Ming",
+        "zh": "明爽"
+      }
+    ],
+    "StoEvoSys": [
+      {
+        "en": "Zeju Sun",
+        "zh": "孙泽钜"
+      }
+    ],
+    "CalofVarinMatandEla": [
+      {
+        "en": "Shuo Yang",
+        "zh": "杨朔"
+      }
+    ],
+    "Theevotheofpoltra-I": [
+      {
+        "en": "Qi Wu",
+        "zh": "吴琦"
+      }
+    ],
+    "UniHigAlg": [
+      {
+        "en": "Quan Chen",
+        "zh": "陈权"
+      }
+    ],
+    "QuaInvandMacLea": [
+      {
+        "en": "Xing Yan",
+        "zh": "严兴"
+      }
+    ],
+    "ReiProUrnWalandBan": [
+      {
+        "en": "Shuo Qin",
+        "zh": "秦硕"
+      }
+    ],
+    "LocComAlgTheandCom": [
+      {
+        "en": "Beihui Yuan",
+        "zh": "袁北彗"
+      }
+    ],
+    "GeoofDisIntSys": [
+      {
+        "en": "Anton Dzhamay",
+        "zh": "Anton Dzhamay"
+      }
+    ],
+    "Inttononanageo2": [
+      {
+        "en": "Hang Yuan",
+        "zh": "袁航"
+      }
+    ],
+    "InttoAsyRepThe": [
+      {
+        "en": "Pavel Nikitin",
+        "zh": "Pavel Nikitin"
+      }
+    ],
+    "Recdevinthrgra": [
+      {
+        "en": "Luis Apolo",
+        "zh": "Luis Apolo"
+      }
+    ],
+    "AIandFin": [
+      {
+        "en": "Zhen Li",
+        "zh": "李振"
+      }
+    ],
+    "RieSur": [
+      {
+        "en": "Zhen Li",
+        "zh": "李震"
+      }
+    ],
+    "GeoofIntSysII": [
+      {
+        "en": "Peter Koroteev",
+        "zh": "Peter Koroteev"
+      }
+    ],
+    "InttoHigOpe": [
+      {
+        "en": "Slava Pimenov",
+        "zh": "Slava Pimenov"
+      }
+    ],
+    "BriInttotheRocCoPro": [
+      {
+        "en": "Hanru Jiang",
+        "zh": "蒋瀚如"
+      }
+    ],
+    "AIandEnt": [
+      {
+        "en": "Yajuan Wang",
+        "zh": "王亚娟"
+      }
+    ],
+    "Topingeoreptheandenugeo": [
+      {
+        "en": "Alexei Latyntsev",
+        "zh": "Alexei Latyntsev"
+      }
+    ],
+    "InttoAppHigBioDatAna": [
+      {
+        "en": "Ang Dong",
+        "zh": "董昂"
+      }
+    ],
+    "CobandAno": [
+      {
+        "en": "Zheyan Wan",
+        "zh": "万喆彦"
+      }
+    ],
+    "Nonquainvandtopfiethe": [
+      {
+        "en": "Yilong Wang",
+        "zh": "王亦龙"
+      }
+    ],
+    "FouandFroofComBioandStaGen": [
+      {
+        "en": "Dengcheng Yang",
+        "zh": "杨登程"
+      }
+    ],
+    "HolDyn": [
+      {
+        "en": "Guillaume Tahar",
+        "zh": "Guillaume Tahar"
+      }
+    ],
+    "AutforandEveUniLat": [
+      {
+        "en": "Taiwang Deng",
+        "zh": "邓太旺"
+      }
+    ],
+    "Holandspemet": [
+      {
+        "en": "Enric Solé-Farré",
+        "zh": "Enric Solé-Farré"
+      }
+    ],
+    "SysIde": [
+      {
+        "en": "Zeju Sun",
+        "zh": "孙泽钜"
+      }
+    ],
+    "InttoKacalg": [
+      {
+        "en": "Chenwei Ruan",
+        "zh": "阮宸炜"
+      }
+    ],
+    "q-dequandq-BLap": [
+      {
+        "en": "Yong Li",
+        "zh": "李镛"
+      }
+    ],
+    "ReileaforFin": [
+      {
+        "en": "Ruize Gao",
+        "zh": "高瑞泽"
+      }
+    ],
+    "EleofInfThe": [
+      {
+        "en": "Meng Cao",
+        "zh": "曹萌"
+      }
+    ],
+    "ModspaofvecbunII": [
+      {
+        "en": "Jianping Wang",
+        "zh": "汪建平"
+      }
+    ],
+    "InttoIntTheandEnuGeo": [
+      {
+        "en": "Yuxiang Liu",
+        "zh": "柳宇翔"
+      }
+    ],
+    "SomAImetandtheapp": [
+      {
+        "en": "Fansheng Xiong",
+        "zh": "熊繁升"
+      }
+    ],
+    "ComQuaofChetheI": [
+      {
+        "en": "Hank Chen",
+        "zh": "Hank Chen"
+      }
+    ],
+    "TopinOpeAlgII": [
+      {
+        "en": "Zhuofeng He",
+        "zh": "贺卓丰"
+      }
+    ],
+    "LoggamandautII": [
+      {
+        "en": "Wenjuan Li",
+        "zh": "李文娟"
+      }
+    ],
+    "DatEngforEco": [
+      {
+        "en": "Dongbo Shi",
+        "zh": "史冬波"
+      }
+    ],
+    "RENNONTHESTAMOD": [
+      {
+        "en": "Hrachya Babujyan",
+        "zh": "Hrachya Babujyan"
+      }
+    ],
+    "MatModofFluFlo": [
+      {
+        "en": "Zhiting Ma",
+        "zh": "马志婷"
+      }
+    ],
+    "Cycfieandzetval": [
+      {
+        "en": "Xiuwu Zhu",
+        "zh": "朱秀武"
+      }
+    ],
+    "InttoQuaCom00": [
+      {
+        "en": "Yongtao Guan",
+        "zh": "关永涛"
+      }
+    ],
+    "TheLaponmetgra": [
+      {
+        "en": "Arnaud Plessis",
+        "zh": "Arnaud Plessis"
+      }
+    ],
+    "Expintdivserresandnonana": [
+      {
+        "en": "Bowen Zhao",
+        "zh": "赵博文"
+      }
+    ],
+    "SpeTopinCry202Spr0": [
+      {
+        "en": "Bei Liang",
+        "zh": "梁蓓"
+      }
+    ],
+    "InttoStrwitCarsym": [
+      {
+        "en": "Kedar S. Kolekar",
+        "zh": "Kedar S. Kolekar"
+      }
+    ],
+    "TopinQuaInfandCom1": [
+      {
+        "en": "Alireza Akbari",
+        "zh": "Alireza Akbari"
+      }
+    ],
+    "QuaofPoistr": [
+      {
+        "en": "Ryszard Nest",
+        "zh": "Ryszard Nest"
+      }
+    ],
+    "FinelemetforsurPDE": [
+      {
+        "en": "Shuo Yang",
+        "zh": "杨朔"
+      }
+    ],
+    "InttoMeaGam": [
+      {
+        "en": "Qi Zhang",
+        "zh": "张琦"
+      }
+    ],
+    "Inttoquatop": [
+      {
+        "en": "Shuang Ming",
+        "zh": "明爽"
+      }
+    ],
+    "QuamecquafiethestrtheNewapp": [
+      {
+        "en": "Albert Schwarz",
+        "zh": "Albert Schwarz"
+      }
+    ],
+    "FrotheinsmodspatotheVafinv": [
+      {
+        "en": "Yuuji Tanaka",
+        "zh": "田中祐二"
+      }
+    ],
+    "RestraandnoneffinQuaThe": [
+      {
+        "en": "Ivan Kostov",
+        "zh": "Ivan Kostov"
+      }
+    ],
+    "LinRepoffingroovedifcha": [
+      {
+        "en": "Kun Zhou",
+        "zh": "周坤"
+      }
+    ],
+    "Quaintspicha": [
+      {
+        "en": "Andrii Liashyk",
+        "zh": "Andrii Liashyk"
+      }
+    ],
+    "AdvtopinGenRel": [
+      {
+        "en": "Piotr Chrusciel",
+        "zh": "Piotr Chrusciel"
+      }
+    ],
+    "LocquafietheandstrtheinBRSfor": [
+      {
+        "en": "Albert Schwarz",
+        "zh": "Albert Schwarz"
+      }
+    ],
+    "MPKC": [
+      {
+        "en": "Peigen Li",
+        "zh": "李培根"
+      }
+    ],
+    "LarFouModII3AMatAlgandApp": [
+      {
+        "en": "Pipi Hu",
+        "zh": "胡丕丕"
+      }
+    ],
+    "Operesworseronchaconopt": [
+      {
+        "en": "Bismark Singh",
+        "zh": "Bismark Singh"
+      }
+    ],
+    "ToponHarAna": [
+      {
+        "en": "Mahdi Hormozi",
+        "zh": "Mahdi Hormozi"
+      }
+    ],
+    "Opttra": [
+      {
+        "en": "Krzysztof Ciosmak",
+        "zh": "Krzysztof Ciosmak"
+      }
+    ],
+    "Aninttooptconthe": [
+      {
+        "en": "Xiaopei Jiao",
+        "zh": "焦小沛"
+      }
+    ],
+    "MetandTecforGenRel": [
+      {
+        "en": "Alejandro Torres-Orjuela",
+        "zh": "Alejandro Torres-Orjuela"
+      }
+    ],
+    "TheofOpeAlgII": [
+      {
+        "en": "Linzhe Huang",
+        "zh": "黄林哲"
+      }
+    ],
+    "Clualgandtrisur": [
+      {
+        "en": "Ping He",
+        "zh": "何平"
+      }
+    ],
+    "Grometinclaintsys": [
+      {
+        "en": "Ivan Sechin",
+        "zh": "Ivan Sechin"
+      }
+    ],
+    "RieGeoandApp": [
+      {
+        "en": "Puskar Mondal",
+        "zh": "Puskar Mondal"
+      }
+    ],
+    "TheofTenNetRep2": [
+      {
+        "en": "Song Cheng",
+        "zh": "程嵩"
+      }
+    ],
+    "CryofSymCip": [
+      {
+        "en": "Yingjie Zhang",
+        "zh": "张英杰"
+      }
+    ],
+    "AlgCur1": [
+      {
+        "en": "Dongsheng Wu",
+        "zh": "吴冬生"
+      }
+    ],
+    "Hodtheandpermap": [
+      {
+        "en": "Dali Shen",
+        "zh": "沈大立"
+      }
+    ],
+    "Rathomthe": [
+      {
+        "en": "Grigory Papayanov",
+        "zh": "Grigory Papayanov"
+      }
+    ],
+    "AlganaofinthieII": [
+      {
+        "en": "Takashi Takebe",
+        "zh": "武部尚志"
+      }
+    ],
+    "Quaalgfou": [
+      {
+        "en": "Hao Dai",
+        "zh": "代昊"
+      }
+    ],
+    "Inttoveralg": [
+      {
+        "en": "Yevgen Makedonskyi",
+        "zh": "Yevgen Makedonskyi"
+      }
+    ],
+    "12x2LeconDeeLeaGeoStaandStaMec": [
+      {
+        "en": "Shailesh Lal",
+        "zh": "Shailesh Lal"
+      }
+    ],
+    "ConandMixTimofMarCha": [
+      {
+        "en": "Shuo Qin",
+        "zh": "秦硕"
+      }
+    ],
+    "FrosymspatoDAH": [
+      {
+        "en": "Sergey Khoroshkin",
+        "zh": "Sergey Khoroshkin"
+      }
+    ],
+    "QuaTodchaasrepexaofaquaintsys": [
+      {
+        "en": "Sergey Derkachov",
+        "zh": "Sergey Derkachov"
+      }
+    ],
+    "Frosublatintencat": [
+      {
+        "en": "Sebastien Palcoux",
+        "zh": "Sebastien Palcoux"
+      }
+    ],
+    "DatAnawitAppinPhyandMacLeaII": [
+      {
+        "en": "Jahed Abedi",
+        "zh": "Jahed Abedi"
+      }
+    ],
+    "ErgTheFroSpeMettoEnt": [
+      {
+        "en": "Sixu Liu",
+        "zh": "刘思序"
+      }
+    ],
+    "MotCoh3": [
+      {
+        "en": "Nanjun Yang",
+        "zh": "杨南君"
+      }
+    ],
+    "NonODEandDynSys": [
+      {
+        "en": "Hamid Mofidi",
+        "zh": "Hamid Mofidi"
+      }
+    ],
+    "MinHypStaReganditsapp": [
+      {
+        "en": "Gaoming Wang",
+        "zh": "王高明"
+      }
+    ],
+    "TheAD2BDuaProandtheUltLCon": [
+      {
+        "en": "W. Hugh Woodin",
+        "zh": "W. Hugh Woodin"
+      }
+    ],
+    "TheofVisSol": [
+      {
+        "en": "Axel Turnquist",
+        "zh": "Axel Turnquist"
+      }
+    ],
+    "StaMecatQiuColTsiUni": [
+      {
+        "en": "Kimyeong Lee",
+        "zh": "Kimyeong Lee"
+      }
+    ],
+    "ChametinDiogeoII": [
+      {
+        "en": "Yong-Suk Moon",
+        "zh": "Yong-Suk Moon"
+      }
+    ],
+    "ComComAlg1": [
+      {
+        "en": "Beihui Yuan",
+        "zh": "袁北彗"
+      }
+    ],
+    "Inttoautfor": [
+      {
+        "en": "Sergey Oblezin",
+        "zh": "Sergey Oblezin"
+      }
+    ],
+    "Knottheory": [
+      {
+        "en": "Fengchun Lei",
+        "zh": "雷逢春"
+      }
+    ],
+    "BerSpa": [
+      {
+        "en": "Håkan Hedenmalm",
+        "zh": "Håkan Hedenmalm"
+      }
+    ],
+    "LecongeoreptheI": [
+      {
+        "en": "Tao Su",
+        "zh": "苏桃"
+      }
+    ],
+    "Exasolinolatwalmod": [
+      {
+        "en": "Ruijie Xu",
+        "zh": "许睿捷"
+      }
+    ],
+    "Evotheofpoltra": [
+      {
+        "en": "Qi Wu",
+        "zh": "吴琦"
+      }
+    ],
+    "InttoMacpol": [
+      {
+        "en": "Dongyu Wu",
+        "zh": "吴冬羽"
+      }
+    ],
+    "DataAssetsDigitalFinance": [
+      {
+        "en": "Ke Tang",
+        "zh": "汤珂"
+      }
+    ],
+    "InttostahomtheviaE2889E": [
+      {
+        "en": "Sergei Ivanov",
+        "zh": "Sergei Ivanov"
+      }
+    ],
+    "Datmulmodandcom": [
+      {
+        "en": "Wuyue Yang",
+        "zh": "杨武岳"
+      }
+    ],
+    "FerForforWeiMul": [
+      {
+        "en": "Anatoli Kirillov",
+        "zh": "Anatoli Kirillov"
+      }
+    ],
+    "LonAsyforNonSchEqu": [
+      {
+        "en": "Li Wang",
+        "zh": "王丽"
+      }
+    ],
+    "IntofDisSys": [
+      {
+        "en": "Anton Dzhamay",
+        "zh": "Anton Dzhamay"
+      }
+    ],
+    "ReptheofsymgroandHecalg": [
+      {
+        "en": "Pavel Nikitin",
+        "zh": "Pavel Nikitin"
+      }
+    ],
+    "TheofschandstaDerCatandInttheII1": [
+      {
+        "en": "Artan Sheshmani",
+        "zh": "Artan Sheshmani"
+      }
+    ],
+    "LogandComIII": [
+      {
+        "en": "Kazuyuki Tanaka",
+        "zh": "田中一之"
+      }
+    ],
+    "DeeGenModforQuaFin": [
+      {
+        "en": "Xing Yan",
+        "zh": "严兴"
+      }
+    ],
+    "Staphyofmac": [
+      {
+        "en": "Sergei Nechaev",
+        "zh": "Sergei Nechaev"
+      }
+    ],
+    "OrtPolDouAffHecAlgandQuaChaVar": [
+      {
+        "en": "Semen Artamonov",
+        "zh": "Semen Artamonov"
+      }
+    ],
+    "FraGeoandAna": [
+      {
+        "en": "Sze-Man Ngai",
+        "zh": "倪思敏"
+      }
+    ],
+    "LLMforFin": [
+      {
+        "en": "Zhen Li",
+        "zh": "李振"
+      }
+    ],
+    "YuvPerLec202Spr": [
+      {
+        "en": "Yuval Peres",
+        "zh": "Yuval Peres"
+      }
+    ],
+    "ClaMec": [
+      {
+        "en": "Zhen Li",
+        "zh": "李震"
+      }
+    ],
+    "Theblaholstaprowitsphsym": [
+      {
+        "en": "Yannis Angelopoulos",
+        "zh": "Yannis Angelopoulos"
+      }
+    ],
+    "PriBunConandHol": [
+      {
+        "en": "Kotaro Kawai",
+        "zh": "河井公大朗"
+      }
+    ],
+    "OptMetAI2026": [
+      {
+        "en": "Yi-Shuai Niu",
+        "zh": "牛一帅"
+      }
+    ],
+    "StrtheII": [
+      {
+        "en": "Fengjun Xu",
+        "zh": "徐锋军"
+      }
+    ],
+    "DifGeoII-Geo": [
+      {
+        "en": "Yingying Zhang",
+        "zh": "张蓥莹"
+      }
+    ],
+    "SelToponEcoNet": [
+      {
+        "en": "Ruichi Xiong",
+        "zh": "熊瑞驰"
+      }
+    ],
+    "ToponAIforMan": [
+      {
+        "en": "Yajuan Wang",
+        "zh": "王亚娟"
+      }
+    ],
+    "BIMMatCirI": [
+      {
+        "en": "Cezar Lupu",
+        "zh": "Cezar Lupu"
+      }
+    ],
+    "CluintsysAdvtop": [
+      {
+        "en": "Andrei Marshakov",
+        "zh": "Andrei Marshakov"
+      }
+    ],
+    "HeakerandfunineIII": [
+      {
+        "en": "Qi Hou",
+        "zh": "侯琦"
+      }
+    ],
+    "StoAnainFin": [
+      {
+        "en": "Qi Zhang",
+        "zh": "张琦"
+      }
+    ],
+    "IntintIntQuaFieThe": [
+      {
+        "en": "Andrii Liashyk",
+        "zh": "Andrii Liashyk"
+      }
+    ],
+    "OpeQuaSysandQuaErrCor": [
+      {
+        "en": "Yu Wang",
+        "zh": "王宇"
+      }
+    ],
+    "Thesixmodandreltop": [
+      {
+        "en": "Ivan Kostov",
+        "zh": "Ivan Kostov"
+      }
+    ],
+    "KHomKKThy": [
+      {
+        "en": "Ryszard Nest",
+        "zh": "Ryszard Nest"
+      }
+    ],
+    "EngBas": [
+      {
+        "en": "Xiaoming Zhang",
+        "zh": "Xiaoming Zhang"
+      }
+    ],
+    "RepTheofAlg": [
+      {
+        "en": "Ping He",
+        "zh": "何平"
+      }
+    ],
+    "ThePatIntinQuaMecandintheQuaFieThe": [
+      {
+        "en": "Hrachya Babujyan",
+        "zh": "Hrachya Babujyan"
+      }
+    ],
+    "RieGeo": [
+      {
+        "en": "Lynn Heller",
+        "zh": "Lynn Heller"
+      }
+    ],
+    "MulModHypRelandKinThe": [
+      {
+        "en": "Zhiting Ma",
+        "zh": "马志婷"
+      }
+    ],
+    "MPSPEPalginconmatphy": [
+      {
+        "en": "Song Cheng",
+        "zh": "程嵩"
+      }
+    ],
+    "UnvMCPTheNewParforModInt": [
+      {
+        "en": "Congwei Song",
+        "zh": "宋丛威"
+      }
+    ],
+    "Inttoquasympai": [
+      {
+        "en": "Bart Vlaar",
+        "zh": "Bart Vlaar"
+      }
+    ],
+    "MacLeaAppinFinMar": [
+      {
+        "en": "Ruize Gao",
+        "zh": "高瑞泽"
+      }
+    ],
+    "InttoQuaInfTheII": [
+      {
+        "en": "Meng Cao",
+        "zh": "曹萌"
+      }
+    ],
+    "Inttodeelea": [
+      {
+        "en": "Hao Dai",
+        "zh": "代昊"
+      }
+    ],
+    "genanacomandthekermet": [
+      {
+        "en": "Ruijie Xu",
+        "zh": "许睿捷"
+      }
+    ],
+    "TopinTopandMacLea1": [
+      {
+        "en": "Serguei Barannikov",
+        "zh": "Serguei Barannikov"
+      }
+    ],
+    "BigDatFin": [
+      {
+        "en": "Zhen Li",
+        "zh": "李振"
+      }
+    ],
+    "AI4DE": [
+      {
+        "en": "Hamid Mofidi",
+        "zh": "Hamid Mofidi"
+      }
+    ],
+    "DeeLeaMetandApptoGeo": [
+      {
+        "en": "Fansheng Xiong",
+        "zh": "熊繁升"
+      }
+    ],
+    "Gaumea": [
+      {
+        "en": "Mahdi Hormozi",
+        "zh": "Mahdi Hormozi"
+      }
+    ],
+    "Poscry2": [
+      {
+        "en": "Dongyu Wu",
+        "zh": "吴冬羽"
+      }
+    ],
+    "TBD": [
+      {
+        "en": "Yingjie Zhang",
+        "zh": "张英杰"
+      }
+    ],
+    "Modspaofalgcuranddiffor": [
+      {
+        "en": "Guillaume Tahar",
+        "zh": "Guillaume Tahar"
+      }
+    ],
+    "AsyAnaofIntSys": [
+      {
+        "en": "Li Wang",
+        "zh": "王丽"
+      }
+    ],
+    "OrbintandSprThe": [
+      {
+        "en": "Taiwang Deng",
+        "zh": "邓太旺"
+      }
+    ],
+    "Ellcurandnumthe": [
+      {
+        "en": "Peigen Li",
+        "zh": "李培根"
+      }
+    ],
+    "InttoLiealgII": [
+      {
+        "en": "Chenwei Ruan",
+        "zh": "阮宸炜"
+      }
+    ],
+    "TopinQuaInfandCom": [
+      {
+        "en": "Alireza Akbari",
+        "zh": "Alireza Akbari"
+      }
+    ],
+    "Obsquamecthratoandpho": [
+      {
+        "en": "Jiehang Zhang",
+        "zh": "张颉颃"
+      }
+    ],
+    "OnbrafuscatII": [
+      {
+        "en": "Sebastien Palcoux",
+        "zh": "Sebastien Palcoux"
+      }
+    ],
+    "InttoBerspa": [
+      {
+        "en": "Tinhinane Amina Azzouz",
+        "zh": "Tinhinane Amina Azzouz"
+      }
+    ],
+    "Symgroandsymandquafun": [
+      {
+        "en": "Anatoli Kirillov",
+        "zh": "Anatoli Kirillov"
+      }
+    ],
+    "RatPotAblSufSpcValPadLfun": [
+      {
+        "en": "Fabrizio Andreatta",
+        "zh": "Fabrizio Andreatta"
+      }
+    ],
+    "AI-ModandSim": [
+      {
+        "en": "Wuyue Yang",
+        "zh": "杨武岳"
+      }
+    ],
+    "LeconhypsinIII": [
+      {
+        "en": "Tao Su",
+        "zh": "苏桃"
+      }
+    ],
+    "GraAstFroThetoDatDis": [
+      {
+        "en": "Jahed Abedi",
+        "zh": "Jahed Abedi"
+      }
+    ],
+    "FunPopandQuaGenonEvo": [
+      {
+        "en": "Qi Wu",
+        "zh": "吴琦"
+      }
+    ],
+    "QuaForonAlgVar": [
+      {
+        "en": "Nanjun Yang",
+        "zh": "杨南君"
+      }
+    ],
+    "GraThe": [
+      {
+        "en": "Benjamin Sudakov",
+        "zh": "Benjamin Sudakov"
+      }
+    ],
+    "ShoDevinRelFlu": [
+      {
+        "en": "Pengyu Le",
+        "zh": "乐鹏宇"
+      }
+    ],
+    "InttotheDonthe": [
+      {
+        "en": "Yuuji Tanaka",
+        "zh": "田中祐二"
+      }
+    ],
+    "ClaandQuaTeiThe": [
+      {
+        "en": "Shuang Ming",
+        "zh": "明爽"
+      }
+    ],
+    "Modspaofvecbunoncur": [
+      {
+        "en": "Jianping Wang",
+        "zh": "汪建平"
+      }
+    ],
+    "AnaGeo": [
+      {
+        "en": "Yongxiong Li",
+        "zh": "李永雄"
+      }
+    ],
+    "StaLeainBioRes": [
+      {
+        "en": "Dengcheng Yang",
+        "zh": "杨登程"
+      }
+    ],
+    "Froquafortomodtencat": [
+      {
+        "en": "Yilong Wang",
+        "zh": "王亦龙"
+      }
+    ],
+    "SpeTopinCry202Aut0": [
+      {
+        "en": "Bei Liang",
+        "zh": "梁蓓"
+      }
+    ],
+    "SinInt": [
+      {
+        "en": "Yurii Lyubarskii",
+        "zh": "Yurii Lyubarskii"
+      }
+    ],
+    "ComGeo0": [
+      {
+        "en": "Enric Solé-Farré",
+        "zh": "Enric Solé-Farré"
+      }
+    ],
+    "L-fandzetfun": [
+      {
+        "en": "Sergey Oblezin",
+        "zh": "Sergey Oblezin"
+      }
+    ],
+    "DatStrandAlgI": [
+      {
+        "en": "Miao He",
+        "zh": "何苗"
+      }
+    ],
+    "AlgandComAspofPlaGra": [
+      {
+        "en": "Hanru Jiang",
+        "zh": "蒋瀚如"
+      }
+    ],
+    "InttoLogandCom": [
+      {
+        "en": "Wenjuan Li",
+        "zh": "李文娟"
+      }
+    ],
+    "InttoAnaNumThe": [
+      {
+        "en": "Cezar Lupu",
+        "zh": "Cezar Lupu"
+      }
+    ],
+    "SpinGeo": [
+      {
+        "en": "Zheyan Wan",
+        "zh": "万喆彦"
+      }
+    ],
+    "FunofStoFil": [
+      {
+        "en": "Zeju Sun",
+        "zh": "孙泽钜"
+      }
+    ],
+    "GeoofIntSys": [
+      {
+        "en": "Peter Koroteev",
+        "zh": "Peter Koroteev"
+      }
+    ],
+    "AdvQuaFieTheGeoofthegaufie0": [
+      {
+        "en": "Pavel Wiegmann",
+        "zh": "Pavel Wiegmann"
+      }
+    ],
+    "QuaFieonaLatTheandApp1": [
+      {
+        "en": "Aleksandr Molochkov",
+        "zh": "Aleksandr Molochkov"
+      }
+    ],
+    "ChametinDiogeo": [
+      {
+        "en": "Yong-Suk Moon",
+        "zh": "Yong-Suk Moon"
+      }
+    ],
+    "Inttonummetfornonpardifequ": [
+      {
+        "en": "Shuo Yang",
+        "zh": "杨朔"
+      }
+    ],
+    "Inttononanageo": [
+      {
+        "en": "Hang Yuan",
+        "zh": "袁航"
+      }
+    ],
+    "InttoG2geo": [
+      {
+        "en": "Kotaro Kawai",
+        "zh": "河井公大朗"
+      }
+    ],
+    "BonGroStrandApp": [
+      {
+        "en": "Alejandro Torres-Orjuela",
+        "zh": "Alejandro Torres-Orjuela"
+      }
+    ],
+    "Inttogeotopon3-m": [
+      {
+        "en": "Yong Li",
+        "zh": "李镛"
+      }
+    ],
+    "PerShe": [
+      {
+        "en": "Grigory Papayanov",
+        "zh": "Grigory Papayanov"
+      }
+    ],
+    "pottherdgra": [
+      {
+        "en": "Pavel Mozolyako",
+        "zh": "Pavel Mozolyako"
+      }
+    ],
+    "EneestfornonwavequinmatGenRel": [
+      {
+        "en": "Sari Ghanem",
+        "zh": "Sari Ghanem"
+      }
+    ],
+    "TheofOpeAlgI": [
+      {
+        "en": "Linzhe Huang",
+        "zh": "黄林哲"
+      }
+    ],
+    "AdvFunAna1": [
+      {
+        "en": "Sze-Man Ngai",
+        "zh": "倪思敏"
+      }
+    ],
+    "OptTraI": [
+      {
+        "en": "Axel Turnquist",
+        "zh": "Axel Turnquist"
+      }
+    ],
+    "LarFouModMatAlgandApp": [
+      {
+        "en": "Pipi Hu",
+        "zh": "胡丕丕"
+      }
+    ],
+    "HowtomodsciinEco": [
+      {
+        "en": "Dongbo Shi",
+        "zh": "史冬波"
+      }
+    ],
+    "TheQuaHalEff": [
+      {
+        "en": "Shailesh Lal",
+        "zh": "Shailesh Lal"
+      }
+    ],
+    "homotopyhomologyofdigraphs": [
+      {
+        "en": "Jingyan Li",
+        "zh": "李京艳"
+      }
+    ],
+    "Anoveofthemodnonmec": [
+      {
+        "en": "Andrey Tsiganov",
+        "zh": "Andrey Tsiganov"
+      }
+    ],
+    "GroTheinPhyI": [
+      {
+        "en": "Yangrui Hu",
+        "zh": "胡玚睿"
+      }
+    ],
+    "InttoNonEvoPDE": [
+      {
+        "en": "Puskar Mondal",
+        "zh": "Puskar Mondal"
+      }
+    ],
+    "ModSpaofRieSur": [
+      {
+        "en": "Dali Shen",
+        "zh": "沈大立"
+      }
+    ],
+    "Ranmatandtheasy": [
+      {
+        "en": "Pavel Nikitin",
+        "zh": "Pavel Nikitin"
+      }
+    ],
+    "PottheontheBerprolin": [
+      {
+        "en": "Arnaud Plessis",
+        "zh": "Arnaud Plessis"
+      }
+    ],
+    "InttoBaySta": [
+      {
+        "en": "Yongtao Guan",
+        "zh": "关永涛"
+      }
+    ],
+    "Hydlimfrostointsys": [
+      {
+        "en": "Tadahisa Funaki",
+        "zh": "舟木 直久"
+      }
+    ],
+    "LinNonLinWavEquAppGenRel": [
+      {
+        "en": "Yannis Angelopoulos",
+        "zh": "Yannis Angelopoulos"
+      }
+    ],
+    "AlganaofinthieI": [
+      {
+        "en": "Takashi Takebe",
+        "zh": "武部尚志"
+      }
+    ],
+    "InttoD-m": [
+      {
+        "en": "Yevgen Makedonskyi",
+        "zh": "Yevgen Makedonskyi"
+      }
+    ],
+    "Quacohandreltop": [
+      {
+        "en": "Slava Pimenov",
+        "zh": "Slava Pimenov"
+      }
+    ],
+    "TheofschandstaDerCatandInttheI": [
+      {
+        "en": "Artan Sheshmani",
+        "zh": "Artan Sheshmani"
+      }
+    ],
+    "LinandNonOpt": [
+      {
+        "en": "Yi-Shuai Niu",
+        "zh": "牛一帅"
+      }
+    ],
+    "AdvProI": [
+      {
+        "en": "Sixu Liu",
+        "zh": "刘思序"
+      }
+    ],
+    "Geomeathe": [
+      {
+        "en": "Yiyue Zhang",
+        "zh": "张一岳"
+      }
+    ],
+    "TopinModCur": [
+      {
+        "en": "Yongxiong Li",
+        "zh": "李永雄"
+      }
+    ],
+    "LecontheRiezetfun": [
+      {
+        "en": "Dongsheng Wu",
+        "zh": "吴冬生"
+      }
+    ],
+    "QuaFreAnaI": [
+      {
+        "en": "Jinsong Wu",
+        "zh": "吴劲松"
+      }
+    ],
+    "AriofCalvar": [
+      {
+        "en": "Hossein Movasati",
+        "zh": "Hossein Movasati"
+      }
+    ],
+    "quaphy0": [
+      {
+        "en": "Fengjun Xu",
+        "zh": "徐锋军"
+      }
+    ],
+    "Cattoofortoppha": [
+      {
+        "en": "Jürgen Fuchs",
+        "zh": "Jürgen Fuchs"
+      }
+    ],
+    "FroinImaProandComVis": [
+      {
+        "en": "Jiebo Song",
+        "zh": "宋洁博"
+      }
+    ],
+    "Topinopealg": [
+      {
+        "en": "Zhuofeng He",
+        "zh": "贺卓丰"
+      }
+    ],
+    "Modconthe": [
+      {
+        "en": "Xiaopei Jiao",
+        "zh": "焦小沛"
+      }
+    ],
+    "MulStaAna": [
+      {
+        "en": "Xin Zhao",
+        "zh": "赵鑫"
+      }
+    ],
+    "AdvAlg": [
+      {
+        "en": "Xin Zhao",
+        "zh": "赵鑫"
+      }
+    ],
+    "TheofEla": [
+      {
+        "en": "Zhen Li",
+        "zh": "李震"
+      }
+    ],
+    "FreHolPro": [
+      {
+        "en": "Shahin Sheikh-Jabbari",
+        "zh": "Shahin Sheikh-Jabbari"
+      }
+    ],
+    "MomentSOSChristoffel": [
+      {
+        "en": "Jean-Bernard Lasserre",
+        "zh": "Jean-Bernard Lasserre"
+      }
+    ],
+    "GeoAppRanMatAsyRep": [
+      {
+        "en": "Anton Nazarov",
+        "zh": "Anton Nazarov"
+      }
+    ],
+    "GeoMeaSinIntHarMea": [
+      {
+        "en": "Pavel Mozolyako",
+        "zh": "Pavel Mozolyako"
+      }
+    ],
+    "AdSCFTIntegrability": [
+      {
+        "en": "Dmytro Volin",
+        "zh": "Dmytro Volin"
+      }
+    ],
+    "LGT": [
+      {
+        "en": "Ivan Kostov",
+        "zh": "Ivan Kostov"
+      }
+    ],
+    "WaveProp": [
+      {
+        "en": "Jiawei Liu",
+        "zh": "刘嘉玮"
+      }
+    ],
+    "PalatiniCartanGravity": [
+      {
+        "en": "Alberto Cattaneo",
+        "zh": "Alberto Cattaneo"
+      }
+    ],
+    "HeakeronHarmanviafunineII": [
+      {
+        "en": "Qi Hou",
+        "zh": "侯琦"
+      }
+    ],
+    "SafetyLLM": [
+      {
+        "en": "Alexey Zaytsev",
+        "zh": "Alexey Zaytsev"
+      }
+    ],
+    "QFTII": [
+      {
+        "en": "Hrachya Babujyan",
+        "zh": "Hrachya Babujyan"
+      }
+    ],
+    "DyaAna": [
+      {
+        "en": "Mahdi Hormozi",
+        "zh": "Mahdi Hormozi"
+      }
+    ],
+    "TopinTopandMacLea": [
+      {
+        "en": "Serguei Barannikov",
+        "zh": "Serguei Barannikov"
+      }
+    ],
+    "MacLeaMetforSolPDE": [
+      {
+        "en": "Fansheng Xiong",
+        "zh": "熊繁升"
+      }
+    ],
+    "ImaandVidPro": [
+      {
+        "en": "Jiebo Song",
+        "zh": "宋洁博"
+      }
+    ],
+    "Supquamec": [
+      {
+        "en": "Dmitri Bykov",
+        "zh": "Dmitri Bykov"
+      }
+    ],
+    "QuaTodcha": [
+      {
+        "en": "Sergey Derkachov",
+        "zh": "Sergey Derkachov"
+      }
+    ],
+    "SpeGraTheoveOrdFie": [
+      {
+        "en": "Anna Muranova",
+        "zh": "Anna Muranova"
+      }
+    ],
+    "InttospefunII": [
+      {
+        "en": "Sergey Khoroshkin",
+        "zh": "Sergey Khoroshkin"
+      }
+    ],
+    "Cluvarandintsys": [
+      {
+        "en": "Andrei Marshakov",
+        "zh": "Andrei Marshakov"
+      }
+    ],
+    "AninttotheBerProlinandcomp-adyn": [
+      {
+        "en": "Arnaud Plessis",
+        "zh": "Arnaud Plessis"
+      }
+    ],
+    "Reptheofredgroovenonlocfie": [
+      {
+        "en": "Taiwang Deng",
+        "zh": "邓太旺"
+      }
+    ],
+    "202TopCry": [
+      {
+        "en": "Bei Liang",
+        "zh": "梁蓓"
+      }
+    ],
+    "Inttoquainfthe": [
+      {
+        "en": "Meng Cao",
+        "zh": "曹萌"
+      }
+    ],
+    "FunofTurMod": [
+      {
+        "en": "Zhiting Ma",
+        "zh": "马志婷"
+      }
+    ],
+    "Inttoquacom1": [
+      {
+        "en": "Hao Dai",
+        "zh": "代昊"
+      }
+    ],
+    "EllCurandCry": [
+      {
+        "en": "Peigen Li",
+        "zh": "李培根"
+      }
+    ],
+    "HomofdiandquiII": [
+      {
+        "en": "Jingyan Li",
+        "zh": "李京艳"
+      }
+    ],
+    "Auttheandforlan": [
+      {
+        "en": "Wenjuan Li",
+        "zh": "李文娟"
+      }
+    ],
+    "Seltopingeoana": [
+      {
+        "en": "Liangdi Zhang",
+        "zh": "张良迪"
+      }
+    ],
+    "InttoQuaTopI": [
+      {
+        "en": "Shuang Ming",
+        "zh": "明爽"
+      }
+    ],
+    "Inttoquacom0": [
+      {
+        "en": "Yu Wang",
+        "zh": "王宇"
+      }
+    ],
+    "AlgstrinnonTFT": [
+      {
+        "en": "Yilong Wang",
+        "zh": "王亦龙"
+      }
+    ],
+    "NatLanProandComLin": [
+      {
+        "en": "Haihua Xie",
+        "zh": "谢海华"
+      }
+    ],
+    "ForSemofProLan2": [
+      {
+        "en": "Hanru Jiang",
+        "zh": "蒋瀚如"
+      }
+    ],
+    "BioTecandThe": [
+      {
+        "en": "Dengcheng Yang",
+        "zh": "杨登程"
+      }
+    ],
+    "Nonfilanddeelea": [
+      {
+        "en": "Xiaopei Jiao",
+        "zh": "焦小沛"
+      }
+    ],
+    "InttovonNeuAlg": [
+      {
+        "en": "Linzhe Huang",
+        "zh": "黄林哲"
+      }
+    ],
+    "AGenInttoStoPro": [
+      {
+        "en": "Congwei Song",
+        "zh": "宋丛威"
+      }
+    ],
+    "InttoGauthe": [
+      {
+        "en": "Yuuji Tanaka",
+        "zh": "田中祐二"
+      }
+    ],
+    "BraFusCat": [
+      {
+        "en": "Sebastien Palcoux",
+        "zh": "Sebastien Palcoux"
+      }
+    ],
+    "AdvTopinIntSysTheSolandApp": [
+      {
+        "en": "Li Wang",
+        "zh": "王丽"
+      }
+    ],
+    "InttoStaThe": [
+      {
+        "en": "Xin Zhao",
+        "zh": "赵鑫"
+      }
+    ],
+    "QuaComanappapp1": [
+      {
+        "en": "Alireza Akbari",
+        "zh": "Alireza Akbari"
+      }
+    ],
+    "Fromanandreltop": [
+      {
+        "en": "Hang Yuan",
+        "zh": "袁航"
+      }
+    ],
+    "CalculationMethod": [
+      {
+        "en": "Yunfeng Cai",
+        "zh": "蔡云峰"
+      }
+    ],
+    "InttoAlgII": [
+      {
+        "en": "Miao He",
+        "zh": "何苗"
+      }
+    ],
+    "CripoiofmasfunMiropeandinthie": [
+      {
+        "en": "Xinxing Tang",
+        "zh": "唐鑫星"
+      }
+    ],
+    "FinTech": [
+      {
+        "en": "Zhen Li",
+        "zh": "李振"
+      }
+    ],
+    "AdvtopinGenRelThegenrelCaupro": [
+      {
+        "en": "Piotr Chrusciel",
+        "zh": "Piotr Chrusciel"
+      }
+    ],
+    "GenSymandTop": [
+      {
+        "en": "Zheyan Wan",
+        "zh": "万喆彦"
+      }
+    ],
+    "LogandComII": [
+      {
+        "en": "Kazuyuki Tanaka",
+        "zh": "田中一之"
+      }
+    ],
+    "InttoLiealg": [
+      {
+        "en": "Chenwei Ruan",
+        "zh": "阮宸炜"
+      }
+    ],
+    "ComAlgSur": [
+      {
+        "en": "Dali Shen",
+        "zh": "沈大立"
+      }
+    ],
+    "Theforofshoin3-dfluII": [
+      {
+        "en": "Pengyu Le",
+        "zh": "乐鹏宇"
+      }
+    ],
+    "Deftheandrathom": [
+      {
+        "en": "Grigory Papayanov",
+        "zh": "Grigory Papayanov"
+      }
+    ],
+    "qKZandBetans": [
+      {
+        "en": "Andrii Liashyk",
+        "zh": "Andrii Liashyk"
+      }
+    ],
+    "Matfouofneu": [
+      {
+        "en": "Hamid Mofidi",
+        "zh": "Hamid Mofidi"
+      }
+    ],
+    "TheofTenNetrep": [
+      {
+        "en": "Song Cheng",
+        "zh": "程嵩"
+      }
+    ],
+    "CheAlgDAHA": [
+      {
+        "en": "Oleg Chalykh",
+        "zh": "Oleg Chalykh"
+      }
+    ],
+    "TimSerAnaMin": [
+      {
+        "en": "Tao Jin",
+        "zh": "金涛"
+      }
+    ],
+    "fpqge": [
+      {
+        "en": "Qi Wu",
+        "zh": "吴琦"
+      }
+    ],
+    "Nummetforeigpro": [
+      {
+        "en": "Shuo Yang",
+        "zh": "杨朔"
+      }
+    ],
+    "InttoErgthe1": [
+      {
+        "en": "Sixu Liu",
+        "zh": "刘思序"
+      }
+    ],
+    "infcatII": [
+      {
+        "en": "Sergei Ivanov",
+        "zh": "Sergei Ivanov"
+      }
+    ],
+    "PytMacLea": [
+      {
+        "en": "Shailesh Lal",
+        "zh": "Shailesh Lal"
+      }
+    ],
+    "OrtPolandDouAffHecAlg": [
+      {
+        "en": "Semen Artamonov",
+        "zh": "Semen Artamonov"
+      }
+    ],
+    "MatTheinDeeLea": [
+      {
+        "en": "Jiayi Kang",
+        "zh": "康家熠"
+      }
+    ],
+    "Inttoresthe": [
+      {
+        "en": "Yong Li",
+        "zh": "李镛"
+      }
+    ],
+    "GL2R": [
+      {
+        "en": "Sergey Oblezin",
+        "zh": "Sergey Oblezin"
+      }
+    ],
+    "ModFor": [
+      {
+        "en": "Yongxiong Li",
+        "zh": "李永雄"
+      }
+    ],
+    "AlgOpe": [
+      {
+        "en": "Slava Pimenov",
+        "zh": "Slava Pimenov"
+      }
+    ],
+    "SpeGraTheFouAlgandAppAbs": [
+      {
+        "en": "Shuliang Bai",
+        "zh": "白淑亮"
+      }
+    ],
+    "TheofschandstaDerCatandInttheII": [
+      {
+        "en": "Artan Sheshmani",
+        "zh": "Artan Sheshmani"
+      }
+    ],
+    "BasofdifgeoIII": [
+      {
+        "en": "Kotaro Kawai",
+        "zh": "河井公大朗"
+      }
+    ],
+    "AdvMetinGeoAna": [
+      {
+        "en": "Yingying Zhang",
+        "zh": "张蓥莹"
+      }
+    ],
+    "InttoAlg": [
+      {
+        "en": "Farahnaz Amiri",
+        "zh": "Farahnaz Amiri"
+      }
+    ],
+    "GeoAspInt": [
+      {
+        "en": "Peter Koroteev",
+        "zh": "Peter Koroteev"
+      }
+    ],
+    "Aninttograwavphy": [
+      {
+        "en": "Alejandro Torres-Orjuela",
+        "zh": "Alejandro Torres-Orjuela"
+      }
+    ],
+    "Inttop-adifequIII": [
+      {
+        "en": "Tinhinane Amina Azzouz",
+        "zh": "Tinhinane Amina Azzouz"
+      }
+    ],
+    "TorEllCur": [
+      {
+        "en": "Yong-Suk Moon",
+        "zh": "Yong-Suk Moon"
+      }
+    ],
+    "AnInttoMinSur": [
+      {
+        "en": "Yiyue Zhang",
+        "zh": "张一岳"
+      }
+    ],
+    "Ergthe": [
+      {
+        "en": "Yuval Peres",
+        "zh": "Yuval Peres"
+      },
+      {
+        "en": "Andrew Best",
+        "zh": "Andrew Best"
+      }
+    ],
+    "RieRocThyDMod": [
+      {
+        "en": "Ryszard Nest",
+        "zh": "Ryszard Nest"
+      }
+    ],
+    "Secmulcom": [
+      {
+        "en": "Dongyu Wu",
+        "zh": "吴冬羽"
+      }
+    ],
+    "MorThe": [
+      {
+        "en": "Guillaume Tahar",
+        "zh": "Guillaume Tahar"
+      }
+    ],
+    "NeuandGenAIinSciVisTheandApp": [
+      {
+        "en": "Ainel Lerner",
+        "zh": "Ainel Lerner"
+      }
+    ],
+    "ReptheoffinLiealgandsuppar2": [
+      {
+        "en": "Yevgen Makedonskyi",
+        "zh": "Yevgen Makedonskyi"
+      }
+    ],
+    "RanMatatFinN": [
+      {
+        "en": "Shamil Shakirov",
+        "zh": "Shamil Shakirov"
+      }
+    ],
+    "MotCoh2": [
+      {
+        "en": "Nanjun Yang",
+        "zh": "杨南君"
+      }
+    ],
+    "AninttoHomAlg": [
+      {
+        "en": "Beihui Yuan",
+        "zh": "袁北彗"
+      }
+    ],
+    "LeconhypsinII": [
+      {
+        "en": "Tao Su",
+        "zh": "苏桃"
+      }
+    ],
+    "Anintontheariofellcur": [
+      {
+        "en": "Dongsheng Wu",
+        "zh": "吴冬生"
+      }
+    ],
+    "HasfunandhassigII": [
+      {
+        "en": "Yingjie Zhang",
+        "zh": "张英杰"
+      }
+    ],
+    "SwaIntandColBehDyn": [
+      {
+        "en": "Wuyue Yang",
+        "zh": "杨武岳"
+      }
+    ],
+    "Asyreptheandranmat": [
+      {
+        "en": "Pavel Nikitin",
+        "zh": "Pavel Nikitin"
+      }
+    ],
+    "SymGroSymFunandGroPol": [
+      {
+        "en": "Anatoli Kirillov",
+        "zh": "Anatoli Kirillov"
+      }
+    ],
+    "CStarAlgKTheory2025": [
+      {
+        "en": "Zhuofeng He",
+        "zh": "贺卓丰"
+      }
+    ],
+    "FluMec2": [
+      {
+        "en": "Zhen Li",
+        "zh": "李震"
+      }
+    ],
+    "AnaMecandFieThe0": [
+      {
+        "en": "Jahed Abedi",
+        "zh": "Jahed Abedi"
+      }
+    ],
+    "DisPaiEqu": [
+      {
+        "en": "Anton Dzhamay",
+        "zh": "Anton Dzhamay"
+      }
+    ],
+    "StaTopRanPat": [
+      {
+        "en": "Sergei Nechaev",
+        "zh": "Sergei Nechaev"
+      }
+    ],
+    "DgManifolds": [
+      {
+        "en": "Ping Xu",
+        "zh": "徐平"
+      }
+    ],
+    "Ortpolandortpolens": [
+      {
+        "en": "Anton Nazarov",
+        "zh": "Anton Nazarov"
+      }
+    ],
+    "DMEMER": [
+      {
+        "en": "Yanbo Wang",
+        "zh": "王砚波"
+      }
+    ],
+    "AnaMecandFieThe": [
+      {
+        "en": "Jahed Abedi",
+        "zh": "Jahed Abedi"
+      }
+    ],
+    "InttoNonDynandCha": [
+      {
+        "en": "Hamid Mofidi",
+        "zh": "Hamid Mofidi"
+      }
+    ],
+    "OptforMacLea": [
+      {
+        "en": "Peter Richtárik",
+        "zh": "Peter Richtárik"
+      }
+    ],
+    "Topdatanaanditsapptomaclea": [
+      {
+        "en": "Serguei Barannikov",
+        "zh": "Serguei Barannikov"
+      }
+    ],
+    "InttoAlgI": [
+      {
+        "en": "Miao He",
+        "zh": "何苗"
+      }
+    ],
+    "HeakeronHarmanviafunine": [
+      {
+        "en": "Qi Hou",
+        "zh": "侯琦"
+      }
+    ],
+    "topdymappnt": [
+      {
+        "en": "Andrew Best",
+        "zh": "Andrew Best"
+      }
+    ],
+    "MatCom": [
+      {
+        "en": "Andrew Best",
+        "zh": "Andrew Best"
+      }
+    ],
+    "Agencouinclafiethe": [
+      {
+        "en": "Dongsheng Wu",
+        "zh": "吴冬生"
+      }
+    ],
+    "Inttop-adifequII": [
+      {
+        "en": "Tinhinane Amina Azzouz",
+        "zh": "Tinhinane Amina Azzouz"
+      }
+    ],
+    "Nondifcal": [
+      {
+        "en": "Ryszard Nest",
+        "zh": "Ryszard Nest"
+      }
+    ],
+    "SolandRelObjinQuaFieTheandStrThe": [
+      {
+        "en": "Kimyeong Lee",
+        "zh": "Kimyeong Lee"
+      }
+    ],
+    "OpenQuantumTodaChain": [
+      {
+        "en": "Sergey Derkachov",
+        "zh": "Sergey Derkachov"
+      }
+    ],
+    "Poscry": [
+      {
+        "en": "Dongyu Wu",
+        "zh": "吴冬羽"
+      }
+    ],
+    "InttoquainfII": [
+      {
+        "en": "Yu Wang",
+        "zh": "王宇"
+      }
+    ],
+    "Hasfunandhassig": [
+      {
+        "en": "Yingjie Zhang",
+        "zh": "张英杰"
+      }
+    ],
+    "ReptheoffinLiealgandsup": [
+      {
+        "en": "Yevgen Makedonskyi",
+        "zh": "Yevgen Makedonskyi"
+      }
+    ],
+    "QFT": [
+      {
+        "en": "Hrachya Babujyan",
+        "zh": "Hrachya Babujyan"
+      }
+    ],
+    "SpeTopinCry202Aut": [
+      {
+        "en": "Bei Liang",
+        "zh": "梁蓓"
+      }
+    ],
+    "Extoffuscat2": [
+      {
+        "en": "Yilong Wang",
+        "zh": "王亦龙"
+      }
+    ],
+    "TopModFor": [
+      {
+        "en": "Zheyan Wan",
+        "zh": "万喆彦"
+      }
+    ],
+    "Inttogensymandapp": [
+      {
+        "en": "Wei Cui",
+        "zh": "崔嵬"
+      }
+    ],
+    "StaLea-Zen": [
+      {
+        "en": "Congwei Song",
+        "zh": "宋丛威"
+      }
+    ],
+    "StaLea": [
+      {
+        "en": "Wuyue Yang",
+        "zh": "杨武岳"
+      }
+    ],
+    "MacLeaforFin": [
+      {
+        "en": "Zhen Li",
+        "zh": "李振"
+      }
+    ],
+    "BurtypresforfusII": [
+      {
+        "en": "Sebastien Palcoux",
+        "zh": "Sebastien Palcoux"
+      }
+    ],
+    "DirOpeandApptoScaCur": [
+      {
+        "en": "Yiyue Zhang",
+        "zh": "张一岳"
+      }
+    ],
+    "LoopModels": [
+      {
+        "en": "Ivan Kostov",
+        "zh": "Ivan Kostov"
+      }
+    ],
+    "Mattheofquainf": [
+      {
+        "en": "Meng Cao",
+        "zh": "曹萌"
+      }
+    ],
+    "FouAnaandParDifEqu": [
+      {
+        "en": "Mahdi Hormozi",
+        "zh": "Mahdi Hormozi"
+      }
+    ],
+    "MetofAlgTopinGraTheHomthe": [
+      {
+        "en": "Yury Muranov",
+        "zh": "Yury Muranov"
+      }
+    ],
+    "SeltopingeoanaⅡ": [
+      {
+        "en": "Liangdi Zhang",
+        "zh": "张良迪"
+      }
+    ],
+    "AIforSolForandInvProinvDifEqu": [
+      {
+        "en": "Fansheng Xiong",
+        "zh": "熊繁升"
+      }
+    ],
+    "TopreltoKZequ": [
+      {
+        "en": "Xinxing Tang",
+        "zh": "唐鑫星"
+      }
+    ],
+    "InttoAlegeoanddegofgeoobj": [
+      {
+        "en": "Guillaume Tahar",
+        "zh": "Guillaume Tahar"
+      }
+    ],
+    "EmbLeainXRTecapptoMat": [
+      {
+        "en": "Ainel Lerner",
+        "zh": "Ainel Lerner"
+      }
+    ],
+    "InttoComCom": [
+      {
+        "en": "Hanru Jiang",
+        "zh": "蒋瀚如"
+      }
+    ],
+    "GeoInvThe": [
+      {
+        "en": "Taiwang Deng",
+        "zh": "邓太旺"
+      }
+    ],
+    "HypSysofFirEqu": [
+      {
+        "en": "Zhiting Ma",
+        "zh": "马志婷"
+      }
+    ],
+    "Theforofshoin3-dflu": [
+      {
+        "en": "Pengyu Le",
+        "zh": "乐鹏宇"
+      }
+    ],
+    "Metofclaintsys": [
+      {
+        "en": "Andrii Liashyk",
+        "zh": "Andrii Liashyk"
+      }
+    ],
+    "InttoDriMod": [
+      {
+        "en": "Chuangqiang Hu",
+        "zh": "胡创强"
+      }
+    ],
+    "InttoHarAna1": [
+      {
+        "en": "Mahdi Hormozi",
+        "zh": "Mahdi Hormozi"
+      }
+    ],
+    "TheS-mpro": [
+      {
+        "en": "Laurentiu Rodina",
+        "zh": "Laurentiu Rodina"
+      }
+    ],
+    "ThemajopeConofAbeIwaThe": [
+      {
+        "en": "Preda Mihăilescu",
+        "zh": "Preda Mihăilescu"
+      }
+    ],
+    "Maztorthe": [
+      {
+        "en": "Yong-Suk Moon",
+        "zh": "Yong-Suk Moon"
+      }
+    ],
+    "TimSerAna": [
+      {
+        "en": "Jiebo Song",
+        "zh": "宋洁博"
+      }
+    ],
+    "AlgofTenNetrep": [
+      {
+        "en": "Song Cheng",
+        "zh": "程嵩"
+      }
+    ],
+    "AlgCur": [
+      {
+        "en": "Dali Shen",
+        "zh": "沈大立"
+      }
+    ],
+    "Finthegovequfortheevoofmicsys": [
+      {
+        "en": "Xiaoming Zhang",
+        "zh": "Xiaoming Zhang"
+      }
+    ],
+    "CCG": [
+      {
+        "en": "Xianfeng David Gu",
+        "zh": "顾险峰"
+      }
+    ],
+    "SteOpeFroClatoMot": [
+      {
+        "en": "Nanjun Yang",
+        "zh": "杨南君"
+      }
+    ],
+    "MistopaboDerCat": [
+      {
+        "en": "Slava Pimenov",
+        "zh": "Slava Pimenov"
+      }
+    ],
+    "Mac": [
+      {
+        "en": "Liyan Han",
+        "zh": "韩立岩"
+      }
+    ],
+    "InttoHarAna": [
+      {
+        "en": "Mahdi Hormozi",
+        "zh": "Mahdi Hormozi"
+      }
+    ],
+    "QuaComanappapp": [
+      {
+        "en": "Alireza Akbari",
+        "zh": "Alireza Akbari"
+      }
+    ],
+    "AdvTheofSta": [
+      {
+        "en": "Xin Zhao",
+        "zh": "赵鑫"
+      }
+    ],
+    "AlgMetinCom": [
+      {
+        "en": "Benjamin Sudakov",
+        "zh": "Benjamin Sudakov"
+      }
+    ],
+    "NonwavequinGenRel": [
+      {
+        "en": "Sari Ghanem",
+        "zh": "Sari Ghanem"
+      }
+    ],
+    "Heionprovaranaricon": [
+      {
+        "en": "Arnaud Plessis",
+        "zh": "Arnaud Plessis"
+      }
+    ],
+    "MacLeaNeuNetandApp": [
+      {
+        "en": "Shailesh Lal",
+        "zh": "Shailesh Lal"
+      }
+    ],
+    "FroinLarLanMod(LL": [
+      {
+        "en": "Haihua Xie",
+        "zh": "谢海华"
+      }
+    ],
+    "InttoDynRen": [
+      {
+        "en": "Konstantin Khanin",
+        "zh": "Konstantin Khanin"
+      }
+    ],
+    "CyclotomicFieldsIwasawaTheory": [
+      {
+        "en": "Preda Mihăilescu",
+        "zh": "Preda Mihăilescu"
+      }
+    ],
+    "DadSciandEng": [
+      {
+        "en": "Yunfeng Cai",
+        "zh": "蔡云峰"
+      }
+    ],
+    "BasofdifgeoII": [
+      {
+        "en": "Kotaro Kawai",
+        "zh": "河井公大朗"
+      }
+    ],
+    "TheofschandstaDerCatandIntthe": [
+      {
+        "en": "Artan Sheshmani",
+        "zh": "Artan Sheshmani"
+      }
+    ],
+    "SmaRisManinPra": [
+      {
+        "en": "Qingfu Liu",
+        "zh": "刘庆富"
+      }
+    ],
+    "DigEco": [
+      {
+        "en": "Fei Long",
+        "zh": "龙飞"
+      }
+    ],
+    "AdvQuaFieTheGeoofthegaufie": [
+      {
+        "en": "Pavel Wiegmann",
+        "zh": "Pavel Wiegmann"
+      }
+    ],
+    "Reptheoftheinfsymgro": [
+      {
+        "en": "Pavel Nikitin",
+        "zh": "Pavel Nikitin"
+      }
+    ],
+    "Inttospefun": [
+      {
+        "en": "Sergey Khoroshkin",
+        "zh": "Sergey Khoroshkin"
+      }
+    ],
+    "StaProofDynSys": [
+      {
+        "en": "Sixu Liu",
+        "zh": "刘思序"
+      }
+    ],
+    "HypandFinEleMet": [
+      {
+        "en": "Shuo Yang",
+        "zh": "杨朔"
+      }
+    ],
+    "SolWavinMatPhy": [
+      {
+        "en": "Li Wang",
+        "zh": "王丽"
+      }
+    ],
+    "evobioandcom": [
+      {
+        "en": "Qi Wu",
+        "zh": "吴琦"
+      }
+    ],
+    "Quaineandcomposmap": [
+      {
+        "en": "Linzhe Huang",
+        "zh": "黄林哲"
+      }
+    ],
+    "QuaTheGroandRep": [
+      {
+        "en": "Hao Dai",
+        "zh": "代昊"
+      }
+    ],
+    "InfDimGra": [
+      {
+        "en": "Semen Artamonov",
+        "zh": "Semen Artamonov"
+      }
+    ],
+    "Inttop-hfun": [
+      {
+        "en": "Peter Gordon",
+        "zh": "Peter Gordon"
+      }
+    ],
+    "BrownianMotionStochasticCalculus": [
+      {
+        "en": "Yuval Peres",
+        "zh": "Yuval Peres"
+      }
+    ],
+    "Ellintandellfun": [
+      {
+        "en": "Takashi Takebe",
+        "zh": "武部尚志"
+      }
+    ],
+    "Nontopinclamec": [
+      {
+        "en": "Andrey Tsiganov",
+        "zh": "Andrey Tsiganov"
+      }
+    ],
+    "advcomana": [
+      {
+        "en": "Yurii Lyubarskii",
+        "zh": "Yurii Lyubarskii"
+      }
+    ],
+    "ATAPPDA": [
+      {
+        "en": "Jingyan Li",
+        "zh": "李京艳"
+      }
+    ],
+    "StoParDifEquIII": [
+      {
+        "en": "Tadahisa Funaki",
+        "zh": "舟木 直久"
+      }
+    ],
+    "Thematforconandfil": [
+      {
+        "en": "Jiayi Kang",
+        "zh": "康家熠"
+      }
+    ],
+    "TopinComAlg": [
+      {
+        "en": "Beihui Yuan",
+        "zh": "袁北彗"
+      }
+    ],
+    "LogandComI": [
+      {
+        "en": "Kazuyuki Tanaka",
+        "zh": "田中一之"
+      }
+    ],
+    "Intto∞": [
+      {
+        "en": "Sergei Ivanov",
+        "zh": "Sergei Ivanov"
+      }
+    ],
+    "InttoFraGeo": [
+      {
+        "en": "Sze-Man Ngai",
+        "zh": "倪思敏"
+      }
+    ],
+    "NonSta": [
+      {
+        "en": "Max Menzies",
+        "zh": "Max Menzies"
+      }
+    ],
+    "K-tKosparfun": [
+      {
+        "en": "Anatoli Kirillov",
+        "zh": "Anatoli Kirillov"
+      }
+    ],
+    "DeeLeaThepluPraProCou": [
+      {
+        "en": "Guoqing Hu",
+        "zh": "Guoqing Hu"
+      }
+    ],
+    "Geoandtopofplaalgcursin": [
+      {
+        "en": "Tao Su",
+        "zh": "苏桃"
+      }
+    ],
+    "TopinAlgTopanditsAppI": [
+      {
+        "en": "Jie Wu",
+        "zh": "吴杰"
+      }
+    ],
+    "AppSta": [
+      {
+        "en": "Jiebo Song",
+        "zh": "宋洁博"
+      }
+    ],
+    "QuaFieonaLatTheandApp": [
+      {
+        "en": "Aleksandr Molochkov",
+        "zh": "Aleksandr Molochkov"
+      }
+    ],
+    "FluMec1": [
+      {
+        "en": "Zhen Li",
+        "zh": "李震"
+      }
+    ],
+    "PaiEquandSym–II": [
+      {
+        "en": "Anton Dzhamay",
+        "zh": "Anton Dzhamay"
+      }
+    ],
+    "FinEngandDerMarI": [
+      {
+        "en": "Ke Tang",
+        "zh": "汤珂"
+      }
+    ],
+    "CstarAlgKThyII": [
+      {
+        "en": "Zhuofeng He",
+        "zh": "贺卓丰"
+      }
+    ],
+    "cattoollowdimQFT": [
+      {
+        "en": "Jürgen Fuchs",
+        "zh": "Jürgen Fuchs"
+      }
+    ],
+    "TheSwaproandthewardardim": [
+      {
+        "en": "Kazem Bitaghsir Fadafan",
+        "zh": "Kazem Bitaghsir Fadafan"
+      }
+    ],
+    "Graastwitbinofsupblahol": [
+      {
+        "en": "Pau Amaro Seoane",
+        "zh": "Pau Amaro Seoane"
+      }
+    ],
+    "ComVisAlgandApp": [
+      {
+        "en": "Jiebo Song",
+        "zh": "宋洁博"
+      }
+    ],
+    "Kritaubasproandmodapp": [
+      {
+        "en": "Andrei Marshakov",
+        "zh": "Andrei Marshakov"
+      }
+    ],
+    "Duaandinvwitapptoasyrepthe": [
+      {
+        "en": "Anton Nazarov",
+        "zh": "Anton Nazarov"
+      }
+    ],
+    "TheCauproinmatGenRel": [
+      {
+        "en": "Sari Ghanem",
+        "zh": "Sari Ghanem"
+      }
+    ],
+    "Algandgeoofelenet": [
+      {
+        "en": "Vassily Gorbounov",
+        "zh": "Vassily Gorbounov"
+      }
+    ],
+    "KnoThe": [
+      {
+        "en": "Vassily Manturov",
+        "zh": "Vassily Manturov"
+      }
+    ],
+    "DyadicMartingalesHarmonicFunctionsII": [
+      {
+        "en": "Pavel Mozolyako",
+        "zh": "Pavel Mozolyako"
+      }
+    ],
+    "expsysreltop": [
+      {
+        "en": "Yurii Belov",
+        "zh": "Yurii Belov"
+      }
+    ],
+    "IntroMathLogic": [
+      {
+        "en": "Boris Shapiro",
+        "zh": "Boris Shapiro"
+      }
+    ],
+    "QSC": [
+      {
+        "en": "Dmytro Volin",
+        "zh": "Dmytro Volin"
+      }
+    ],
+    "InttoEMRandSpaGraWavDetwitLIS": [
+      {
+        "en": "Pau Amaro Seoane",
+        "zh": "Pau Amaro Seoane"
+      }
+    ],
+    "Flamansigmod": [
+      {
+        "en": "Dmitri Bykov",
+        "zh": "Dmitri Bykov"
+      }
+    ],
+    "Disandnorinmothomthe": [
+      {
+        "en": "Peng Du",
+        "zh": "杜鹏"
+      }
+    ],
+    "Geonumint1": [
+      {
+        "en": "Zaijiu Shang",
+        "zh": "尚在久"
+      }
+    ],
+    "LarNMatModSpeCur": [
+      {
+        "en": "Ivan Kostov",
+        "zh": "Ivan Kostov"
+      }
+    ],
+    "OptMetforMacLea": [
+      {
+        "en": "Yi-Shuai Niu",
+        "zh": "牛一帅"
+      }
+    ],
+    "opralgbiucontennet": [
+      {
+        "en": "Yasuyuki Kawahigashi",
+        "zh": "Yasuyuki Kawahigashi"
+      }
+    ],
+    "TheBolEquanditsApp": [
+      {
+        "en": "Zhiting Ma",
+        "zh": "马志婷"
+      }
+    ],
+    "TheProandAppofSolinMatPhy": [
+      {
+        "en": "Li Wang",
+        "zh": "王丽"
+      }
+    ],
+    "一EquMod": [
+      {
+        "en": "Liyan Han",
+        "zh": "韩立岩"
+      }
+    ],
+    "Extoffuscat": [
+      {
+        "en": "Yilong Wang",
+        "zh": "王亦龙"
+      }
+    ],
+    "CStarAlgKTheory": [
+      {
+        "en": "Zhuofeng He",
+        "zh": "贺卓丰"
+      }
+    ],
+    "DeeLea": [
+      {
+        "en": "Guoqing Hu",
+        "zh": "Guoqing Hu"
+      }
+    ],
+    "Aninvtogrotheinquaphy": [
+      {
+        "en": "Hao Dai",
+        "zh": "代昊"
+      }
+    ],
+    "StometforStaLea": [
+      {
+        "en": "Congwei Song",
+        "zh": "宋丛威"
+      }
+    ],
+    "Quaineandquaent": [
+      {
+        "en": "Linzhe Huang",
+        "zh": "黄林哲"
+      }
+    ],
+    "MacLeainModandCom": [
+      {
+        "en": "Fansheng Xiong",
+        "zh": "熊繁升"
+      }
+    ],
+    "MattheofquainfI": [
+      {
+        "en": "Meng Cao",
+        "zh": "曹萌"
+      }
+    ],
+    "Inttoshaopt": [
+      {
+        "en": "Shuo Yang",
+        "zh": "杨朔"
+      }
+    ],
+    "FinTec(Fi": [
+      {
+        "en": "Zhen Li",
+        "zh": "李振"
+      }
+    ],
+    "SphsymmasEinfie": [
+      {
+        "en": "Pengyu Le",
+        "zh": "乐鹏宇"
+      }
+    ],
+    "SpeTopinCry202Spr": [
+      {
+        "en": "Bei Liang",
+        "zh": "梁蓓"
+      }
+    ],
+    "InttoHetStrCom": [
+      {
+        "en": "Juntao Wang",
+        "zh": "王军涛"
+      }
+    ],
+    "TheFouofLarLanMod(LL": [
+      {
+        "en": "Haihua Xie",
+        "zh": "谢海华"
+      }
+    ],
+    "Inttop-adifequ": [
+      {
+        "en": "Tinhinane Amina Azzouz",
+        "zh": "Tinhinane Amina Azzouz"
+      }
+    ],
+    "SimhomtheI": [
+      {
+        "en": "Jie Wu",
+        "zh": "吴杰"
+      }
+    ],
+    "Aninttoheithegeovie": [
+      {
+        "en": "Arnaud Plessis",
+        "zh": "Arnaud Plessis"
+      }
+    ],
+    "Algandgeoaspofsolequ": [
+      {
+        "en": "Andrii Liashyk",
+        "zh": "Andrii Liashyk"
+      }
+    ],
+    "Homof(diandqui": [
+      {
+        "en": "Jingyan Li",
+        "zh": "李京艳"
+      }
+    ],
+    "Dioproandp-apermap": [
+      {
+        "en": "Yong-Suk Moon",
+        "zh": "Yong-Suk Moon"
+      }
+    ],
+    "Inttoquacom": [
+      {
+        "en": "Yu Wang",
+        "zh": "王宇"
+      }
+    ],
+    "C-Psymandcob": [
+      {
+        "en": "Zheyan Wan",
+        "zh": "万喆彦"
+      }
+    ],
+    "FluMec": [
+      {
+        "en": "Zhen Li",
+        "zh": "李震"
+      }
+    ],
+    "Malliavin": [
+      {
+        "en": "Xiangdong Li",
+        "zh": "李向东"
+      }
+    ],
+    "Burtypresforfuscat": [
+      {
+        "en": "Sebastien Palcoux",
+        "zh": "Sebastien Palcoux"
+      }
+    ],
+    "InttoArttrafor": [
+      {
+        "en": "Taiwang Deng",
+        "zh": "邓太旺"
+      }
+    ],
+    "FirPriforMatandAIRes0": [
+      {
+        "en": "Xiaoming Zhang",
+        "zh": "Xiaoming Zhang"
+      }
+    ],
+    "Twodirinscaamp": [
+      {
+        "en": "Laurentiu Rodina",
+        "zh": "Laurentiu Rodina"
+      }
+    ],
+    "IsodefandtaufunIII": [
+      {
+        "en": "Xinxing Tang",
+        "zh": "唐鑫星"
+      }
+    ],
+    "LogandFouII": [
+      {
+        "en": "Kazuyuki Tanaka",
+        "zh": "田中一之"
+      }
+    ],
+    "QuaErrCor": [
+      {
+        "en": "Chengdong Tao",
+        "zh": "陶成东"
+      }
+    ],
+    "ClaConinGeoTop": [
+      {
+        "en": "Guillaume Tahar",
+        "zh": "Guillaume Tahar"
+      }
+    ],
+    "thefouneuappscirepgenaimod": [
+      {
+        "en": "Ainel Lerner",
+        "zh": "Ainel Lerner"
+      }
+    ],
+    "ThoofTenNetrep": [
+      {
+        "en": "Song Cheng",
+        "zh": "程嵩"
+      }
+    ],
+    "Ates": [
+      {
+        "en": "Kiranmoy Das",
+        "zh": "Kiranmoy Das"
+      }
+    ],
+    "QuaTra": [
+      {
+        "en": "Qingfu Liu",
+        "zh": "刘庆富"
+      }
+    ],
+    "TopicsProbability": [
+      {
+        "en": "Yuval Peres",
+        "zh": "Yuval Peres"
+      }
+    ],
+    "MathematicalCommunication": [
+      {
+        "en": "Yuval Peres",
+        "zh": "Yuval Peres"
+      },
+      {
+        "en": "Andrew Best",
+        "zh": "Andrew Best"
+      }
+    ],
+    "StaleaandmodII": [
+      {
+        "en": "Max Menzies",
+        "zh": "Max Menzies"
+      }
+    ],
+    "ForSemofProLan": [
+      {
+        "en": "Hanru Jiang",
+        "zh": "蒋瀚如"
+      }
+    ],
+    "TopinGroThe": [
+      {
+        "en": "Sergey Oblezin",
+        "zh": "Sergey Oblezin"
+      }
+    ],
+    "Simhomtheandmodcat": [
+      {
+        "en": "Chuangqiang Hu",
+        "zh": "胡创强"
+      }
+    ],
+    "OpinionDynamics": [
+      {
+        "en": "Yuval Peres",
+        "zh": "Yuval Peres"
+      }
+    ],
+    "PraMacLeaThePhy": [
+      {
+        "en": "Shailesh Lal",
+        "zh": "Shailesh Lal"
+      }
+    ],
+    "InttoErgthe": [
+      {
+        "en": "Sixu Liu",
+        "zh": "刘思序"
+      }
+    ],
+    "TopinmodhomtheII": [
+      {
+        "en": "Fedor Pavutnitskiy",
+        "zh": "Fedor Pavutnitskiy"
+      }
+    ],
+    "Coldynofactmat": [
+      {
+        "en": "Wuyue Yang",
+        "zh": "杨武岳"
+      }
+    ],
+    "Symfunandrepthe": [
+      {
+        "en": "Pavel Nikitin",
+        "zh": "Pavel Nikitin"
+      }
+    ],
+    "FinEngandDerMar": [
+      {
+        "en": "Ke Tang",
+        "zh": "汤珂"
+      }
+    ],
+    "AffLiealgandaffquagro": [
+      {
+        "en": "Bart Vlaar",
+        "zh": "Bart Vlaar"
+      }
+    ],
+    "TorVar": [
+      {
+        "en": "Dali Shen",
+        "zh": "沈大立"
+      }
+    ],
+    "ComComandAlgGeo": [
+      {
+        "en": "Slava Pimenov",
+        "zh": "Slava Pimenov"
+      }
+    ],
+    "combinatorics": [
+      {
+        "en": "Anatoli Kirillov",
+        "zh": "Anatoli Kirillov"
+      }
+    ],
+    "Basofdifgeo": [
+      {
+        "en": "Kotaro Kawai",
+        "zh": "河井公大朗"
+      }
+    ],
+    "ellintellfun2": [
+      {
+        "en": "Takashi Takebe",
+        "zh": "武部尚志"
+      }
+    ],
+    "PaS": [
+      {
+        "en": "Anton Dzhamay",
+        "zh": "Anton Dzhamay"
+      }
+    ],
+    "MotCoh1": [
+      {
+        "en": "Nanjun Yang",
+        "zh": "杨南君"
+      }
+    ],
+    "HecalgandMacpol": [
+      {
+        "en": "Yevgen Makedonskyi",
+        "zh": "Yevgen Makedonskyi"
+      }
+    ],
+    "schthymodalggeoII": [
+      {
+        "en": "Artan Sheshmani",
+        "zh": "Artan Sheshmani"
+      }
+    ],
+    "comcomalg": [
+      {
+        "en": "Beihui Yuan",
+        "zh": "袁北彗"
+      }
+    ],
+    "geoana1": [
+      {
+        "en": "Liangdi Zhang",
+        "zh": "张良迪"
+      }
+    ],
+    "spdeII": [
+      {
+        "en": "Tadahisa Funaki",
+        "zh": "舟木 直久"
+      }
+    ],
+    "MagnitudeHomologyII": [
+      {
+        "en": "Sergei Ivanov",
+        "zh": "Sergei Ivanov"
+      }
+    ],
+    "ranmatasyrep": [
+      {
+        "en": "Anton Nazarov",
+        "zh": "Anton Nazarov"
+      }
+    ],
+    "SpectralSynthesis": [
+      {
+        "en": "Yurii Belov",
+        "zh": "Yurii Belov"
+      }
+    ],
+    "DyadicMartingalesHarmonicFunctionsI": [
+      {
+        "en": "Pavel Mozolyako",
+        "zh": "Pavel Mozolyako"
+      }
+    ],
+    "leafschemeshodgeloci": [
+      {
+        "en": "Hossein Movasati",
+        "zh": "Hossein Movasati"
+      }
+    ],
+    "mtdalgtopgrpthy": [
+      {
+        "en": "Yury Muranov",
+        "zh": "Yury Muranov"
+      }
+    ],
+    "braidgroup": [
+      {
+        "en": "Bart Vlaar",
+        "zh": "Bart Vlaar"
+      }
+    ],
+    "noncomalggeo": [
+      {
+        "en": "Slava Pimenov",
+        "zh": "Slava Pimenov"
+      }
+    ],
+    "spin7geo": [
+      {
+        "en": "Kotaro Kawai",
+        "zh": "河井公大朗"
+      }
+    ],
+    "heighttheory": [
+      {
+        "en": "Arnaud Plessis",
+        "zh": "Arnaud Plessis"
+      }
+    ],
+    "quantumchannels": [
+      {
+        "en": "Meng Cao",
+        "zh": "曹萌"
+      }
+    ],
+    "engbasmath": [
+      {
+        "en": "Xiaoming Zhang",
+        "zh": "Xiaoming Zhang"
+      }
+    ],
+    "tripriequcat": [
+      {
+        "en": "Sebastien Palcoux",
+        "zh": "Sebastien Palcoux"
+      }
+    ],
+    "probmachlear": [
+      {
+        "en": "Alexey Zaytsev",
+        "zh": "Alexey Zaytsev"
+      }
+    ],
+    "DesAnaExp": [
+      {
+        "en": "Sixu Liu",
+        "zh": "刘思序"
+      }
+    ],
+    "Neuroaesthetics": [
+      {
+        "en": "Ainel Lerner",
+        "zh": "Ainel Lerner"
+      }
+    ],
+    "panorama": [
+      {
+        "en": "Guillaume Tahar",
+        "zh": "Guillaume Tahar"
+      }
+    ],
+    "exasolmodstamec": [
+      {
+        "en": "Andrii Liashyk",
+        "zh": "Andrii Liashyk"
+      }
+    ],
+    "isodeftaufunII": [
+      {
+        "en": "Xinxing Tang",
+        "zh": "唐鑫星"
+      }
+    ],
+    "blockciphers": [
+      {
+        "en": "Chengdong Tao",
+        "zh": "陶成东"
+      }
+    ],
+    "ai4science": [
+      {
+        "en": "Fansheng Xiong",
+        "zh": "熊繁升"
+      }
+    ],
+    "FinanceII": [
+      {
+        "en": "Zhen Li",
+        "zh": "李振"
+      }
+    ],
+    "comalgtopI": [
+      {
+        "en": "Jie Wu",
+        "zh": "吴杰"
+      }
+    ],
+    "geomec": [
+      {
+        "en": "Andrey Tsiganov",
+        "zh": "Andrey Tsiganov"
+      }
+    ],
+    "geoscaamp": [
+      {
+        "en": "Laurentiu Rodina",
+        "zh": "Laurentiu Rodina"
+      }
+    ],
+    "potfuscatbey": [
+      {
+        "en": "Yilong Wang",
+        "zh": "王亦龙"
+      }
+    ],
+    "concolrieman": [
+      {
+        "en": "Pengyu Le",
+        "zh": "乐鹏宇"
+      }
+    ],
+    "kostov": [
+      {
+        "en": "Ivan Kostov",
+        "zh": "Ivan Kostov"
+      }
+    ],
+    "geonumintII": [
+      {
+        "en": "Zaijiu Shang",
+        "zh": "尚在久"
+      }
+    ],
+    "modhomthyII": [
+      {
+        "en": "Fedor Pavutnitskiy",
+        "zh": "Fedor Pavutnitskiy"
+      }
+    ],
+    "stochasticPDE": [
+      {
+        "en": "Tadahisa Funaki",
+        "zh": "舟木 直久"
+      }
+    ],
+    "quainfII": [
+      {
+        "en": "Yu Wang",
+        "zh": "王宇"
+      }
+    ],
+    "frontiersNLP": [
+      {
+        "en": "Haihua Xie",
+        "zh": "谢海华"
+      }
+    ],
+    "ellintellfun1": [
+      {
+        "en": "Takashi Takebe",
+        "zh": "武部尚志"
+      }
+    ],
+    "SpecDTV": [
+      {
+        "en": "Erjuan Fu",
+        "zh": "傅二娟"
+      }
+    ],
+    "QuaRskManIII": [
+      {
+        "en": "Qingfu Liu",
+        "zh": "刘庆富"
+      }
+    ],
+    "game": [
+      {
+        "en": "Yuval Peres",
+        "zh": "Yuval Peres"
+      }
+    ],
+    "SupersymmetrySupergravity": [
+      {
+        "en": "Hossein Yavartanoo",
+        "zh": "Hossein Yavartanoo"
+      }
+    ],
+    "probcomb": [
+      {
+        "en": "Benjamin Sudakov",
+        "zh": "Benjamin Sudakov"
+      }
+    ],
+    "riemannian": [
+      {
+        "en": "Lynn Heller",
+        "zh": "Lynn Heller"
+      }
+    ],
+    "geotop": [
+      {
+        "en": "Jinsong Wu",
+        "zh": "吴劲松"
+      }
+    ],
+    "logicfoundationsI": [
+      {
+        "en": "Kazuyuki Tanaka",
+        "zh": "田中一之"
+      }
+    ],
+    "ArdIsgMod80II": [
+      {
+        "en": "Senya Shlosman",
+        "zh": "Senya Shlosman"
+      }
+    ],
+    "autreplfun": [
+      {
+        "en": "Taiwang Deng",
+        "zh": "邓太旺"
+      }
+    ],
+    "SetOpeClaMot2023": [
+      {
+        "en": "Nanjun Yang",
+        "zh": "杨南君"
+      }
+    ],
+    "tophomthytop": [
+      {
+        "en": "Tyrone Cutler",
+        "zh": "Tyrone Cutler"
+      }
+    ],
+    "int2Dstasys1p1Dqft": [
+      {
+        "en": "Hrachya Babujyan",
+        "zh": "Hrachya Babujyan"
+      }
+    ],
+    "schcalsympol": [
+      {
+        "en": "Anatoli Kirillov",
+        "zh": "Anatoli Kirillov"
+      }
+    ],
+    "wavelets": [
+      {
+        "en": "Yurii Lyubarskii",
+        "zh": "Yurii Lyubarskii"
+      }
+    ],
+    "simhomglmyhom": [
+      {
+        "en": "Jingyan Li",
+        "zh": "李京艳"
+      }
+    ],
+    "macroeconomics": [
+      {
+        "en": "Liyan Han",
+        "zh": "韩立岩"
+      }
+    ],
+    "asyrepthy": [
+      {
+        "en": "Pavel Nikitin",
+        "zh": "Pavel Nikitin"
+      }
+    ],
+    "comsysdyncon": [
+      {
+        "en": "Wuyue Yang",
+        "zh": "杨武岳"
+      }
+    ],
+    "pridiethy": [
+      {
+        "en": "Yong-Suk Moon",
+        "zh": "Yong-Suk Moon"
+      }
+    ],
+    "coxgrphekalgmacpol": [
+      {
+        "en": "Yevgen Makedonskyi",
+        "zh": "Yevgen Makedonskyi"
+      }
+    ],
+    "maghom": [
+      {
+        "en": "Sergei Ivanov",
+        "zh": "Sergei Ivanov"
+      }
+    ],
+    "selcatthyII": [
+      {
+        "en": "Hao Zheng",
+        "zh": "郑浩"
+      }
+    ],
+    "schthymodalggeo": [
+      {
+        "en": "Artan Sheshmani",
+        "zh": "Artan Sheshmani"
+      }
+    ],
+    "spetopcry2023a": [
+      {
+        "en": "Bei Liang",
+        "zh": "梁蓓"
+      }
+    ],
+    "staleamod": [
+      {
+        "en": "Max Menzies",
+        "zh": "Max Menzies"
+      }
+    ],
+    "GeometricHydrodynamics": [
+      {
+        "en": "Pavel Wiegmann",
+        "zh": "Pavel Wiegmann"
+      }
+    ],
+    "AnaMetNeuNet": [
+      {
+        "en": "Shailesh Lal",
+        "zh": "Shailesh Lal"
+      }
+    ],
+    "delignehitchin": [
+      {
+        "en": "Sebastian Heller",
+        "zh": "Sebastian Heller"
+      }
+    ],
+    "cobordism": [
+      {
+        "en": "Zheyan Wan",
+        "zh": "万喆彦"
+      }
+    ],
+    "cft": [
+      {
+        "en": "Chuangqiang Hu",
+        "zh": "胡创强"
+      }
+    ],
+    "repfincom": [
+      {
+        "en": "Boris Shapiro",
+        "zh": "Boris Shapiro"
+      }
+    ],
+    "HypergeometricFunctions": [
+      {
+        "en": "Dali Shen",
+        "zh": "沈大立"
+      }
+    ],
+    "basicmathlog": [
+      {
+        "en": "Hanru Jiang",
+        "zh": "蒋瀚如"
+      }
+    ],
+    "staleaenl": [
+      {
+        "en": "Congwei Song",
+        "zh": "宋丛威"
+      }
+    ],
+    "holttbardef": [
+      {
+        "en": "Luis Apolo",
+        "zh": "Luis Apolo"
+      }
+    ],
+    "tennetalgII": [
+      {
+        "en": "Song Cheng",
+        "zh": "程嵩"
+      }
+    ],
+    "FinEngDerMar2023A": [
+      {
+        "en": "Ke Tang",
+        "zh": "汤珂"
+      }
+    ],
+    "linmodregtech": [
+      {
+        "en": "Kiranmoy Das",
+        "zh": "Kiranmoy Das"
+      }
+    ],
+    "cstaralgkthy": [
+      {
+        "en": "Zhuofeng He",
+        "zh": "贺卓丰"
+      }
+    ],
+    "advriskanalysis": [
+      {
+        "en": "Fabrizo Ruggeri",
+        "zh": "Fabrizo Ruggeri"
+      }
+    ],
+    "algmorKthy": [
+      {
+        "en": "Andrei Lavrenov",
+        "zh": "Andrei Lavrenov"
+      }
+    ],
+    "superfermat": [
+      {
+        "en": "Preda Mihăilescu",
+        "zh": "Preda Mihăilescu"
+      }
+    ],
+    "mincmcr3": [
+      {
+        "en": "William Meeks",
+        "zh": "William Meeks"
+      }
+    ],
+    "gaboranalysis": [
+      {
+        "en": "Yurii Belov",
+        "zh": "Yurii Belov"
+      }
+    ],
+    "potentialtheory": [
+      {
+        "en": "Pavel Mozolyako",
+        "zh": "Pavel Mozolyako"
+      }
+    ],
+    "modeltheory": [
+      {
+        "en": "Dong Quan Ngoc Nguyen",
+        "zh": "Dong Quan Ngoc Nguyen"
+      }
+    ],
+    "freefermionslimitshapes": [
+      {
+        "en": "Anton Nazarov",
+        "zh": "Anton Nazarov"
+      }
+    ],
+    "exrateproblem": [
+      {
+        "en": "Liyan Han",
+        "zh": "韩立岩"
+      }
+    ],
+    "geonumint": [
+      {
+        "en": "Zaijiu Shang",
+        "zh": "尚在久"
+      }
+    ],
+    "fudnlp": [
+      {
+        "en": "Haihua Xie",
+        "zh": "谢海华"
+      }
+    ],
+    "funthyquachl": [
+      {
+        "en": "Meng Cao",
+        "zh": "曹萌"
+      }
+    ],
+    "geostrsur": [
+      {
+        "en": "Guillaume Tahar",
+        "zh": "Guillaume Tahar"
+      }
+    ],
+    "modtencat": [
+      {
+        "en": "Yilong Wang",
+        "zh": "王亦龙"
+      }
+    ],
+    "lanparcovgrp": [
+      {
+        "en": "Yifei Zhao",
+        "zh": "Yifei Zhao"
+      }
+    ],
+    "intpatsys": [
+      {
+        "en": "Tadahisa Funaki",
+        "zh": "舟木 直久"
+      }
+    ],
+    "fibbunchaclsindthm": [
+      {
+        "en": "Zheyan Wan",
+        "zh": "万喆彦"
+      }
+    ],
+    "spinchain": [
+      {
+        "en": "Andrii Liashyk",
+        "zh": "Andrii Liashyk"
+      }
+    ],
+    "kahgeo": [
+      {
+        "en": "Kotaro Kawai",
+        "zh": "河井公大朗"
+      }
+    ],
+    "RiemannSurfaces": [
+      {
+        "en": "Sebastian Heller",
+        "zh": "Sebastian Heller"
+      }
+    ],
+    "digbank": [
+      {
+        "en": "Zhen Li",
+        "zh": "李振"
+      }
+    ],
+    "fuscatIV": [
+      {
+        "en": "Sebastien Palcoux",
+        "zh": "Sebastien Palcoux"
+      }
+    ],
+    "motcoh": [
+      {
+        "en": "Nanjun Yang",
+        "zh": "杨南君"
+      }
+    ],
+    "SINDy": [
+      {
+        "en": "Wuyue Yang",
+        "zh": "杨武岳"
+      }
+    ],
+    "fmlsemprglag": [
+      {
+        "en": "Hanru Jiang",
+        "zh": "蒋瀚如"
+      }
+    ],
+    "willmore": [
+      {
+        "en": "Lynn Heller",
+        "zh": "Lynn Heller"
+      }
+    ],
+    "spetopcryptography": [
+      {
+        "en": "Bei Liang",
+        "zh": "梁蓓"
+      }
+    ],
+    "QuaTradingII": [
+      {
+        "en": "Qingfu Liu",
+        "zh": "刘庆富"
+      }
+    ],
+    "coharigrp": [
+      {
+        "en": "Taiwang Deng",
+        "zh": "邓太旺"
+      }
+    ],
+    "quafouanaIII": [
+      {
+        "en": "Jinsong Wu",
+        "zh": "吴劲松"
+      }
+    ],
+    "regthyminsufeucspc": [
+      {
+        "en": "Pengyu Le",
+        "zh": "乐鹏宇"
+      }
+    ],
+    "dmodules": [
+      {
+        "en": "Slava Pimenov",
+        "zh": "Slava Pimenov"
+      }
+    ],
+    "phyinfneunet": [
+      {
+        "en": "Fansheng Xiong",
+        "zh": "熊繁升"
+      }
+    ],
+    "cryc": [
+      {
+        "en": "Chengdong Tao",
+        "zh": "陶成东"
+      }
+    ],
+    "quacom": [
+      {
+        "en": "Yu Wang",
+        "zh": "王宇"
+      }
+    ],
+    "logcomII": [
+      {
+        "en": "Kazuyuki Tanaka",
+        "zh": "田中一之"
+      }
+    ],
+    "tennetthy": [
+      {
+        "en": "Song Cheng",
+        "zh": "程嵩"
+      }
+    ],
+    "fucfldthy": [
+      {
+        "en": "Chuangqiang Hu",
+        "zh": "胡创强"
+      }
+    ],
+    "confspchomthy": [
+      {
+        "en": "Jie Wu",
+        "zh": "吴杰"
+      }
+    ],
+    "MacLenThePhy": [
+      {
+        "en": "Shailesh Lal",
+        "zh": "Shailesh Lal"
+      }
+    ],
+    "DTGW": [
+      {
+        "en": "Artan Sheshmani",
+        "zh": "Artan Sheshmani"
+      }
+    ],
+    "pdeddml": [
+      {
+        "en": "Xiaoming Zhang",
+        "zh": "Xiaoming Zhang"
+      }
+    ],
+    "virtualreality": [
+      {
+        "en": "Yu He",
+        "zh": "何煜"
+      }
+    ],
+    "opttraapp": [
+      {
+        "en": "Xiangdong Li",
+        "zh": "李向东"
+      }
+    ],
+    "staprpdynsys": [
+      {
+        "en": "Sixu Liu",
+        "zh": "刘思序"
+      }
+    ],
+    "ComplexGR": [
+      {
+        "en": "Lars Andersson",
+        "zh": "Lars Andersson"
+      }
+    ],
+    "FinEngDerMar2023S": [
+      {
+        "en": "Ke Tang",
+        "zh": "汤珂"
+      }
+    ],
+    "geodispe": [
+      {
+        "en": "Anton Dzhamay",
+        "zh": "Anton Dzhamay"
+      }
+    ],
+    "isodeftaufun": [
+      {
+        "en": "Xinxing Tang",
+        "zh": "唐鑫星"
+      }
+    ],
+    "infdimliealgaffquagrp": [
+      {
+        "en": "Bart Vlaar",
+        "zh": "Bart Vlaar"
+      }
+    ],
+    "quaaspblkhol": [
+      {
+        "en": "Hossein Yavartanoo",
+        "zh": "Hossein Yavartanoo"
+      }
+    ],
+    "apphomhomI": [
+      {
+        "en": "Jingyan Li",
+        "zh": "李京艳"
+      },
+      {
+        "en": "Sergei Ivanov",
+        "zh": "Sergei Ivanov"
+      }
+    ],
+    "modhomthy": [
+      {
+        "en": "Fedor Pavutnitskiy",
+        "zh": "Fedor Pavutnitskiy"
+      },
+      {
+        "en": "Tyrone Cutler",
+        "zh": "Tyrone Cutler"
+      }
+    ],
+    "toposquathy": [
+      {
+        "en": "William Donovan",
+        "zh": "William Donovan"
+      }
+    ],
+    "lapgro": [
+      {
+        "en": "Yuval Peres",
+        "zh": "Yuval Peres"
+      }
+    ],
+    "eigfamgalreppadiclfun": [
+      {
+        "en": "Yong-Suk Moon",
+        "zh": "Yong-Suk Moon"
+      }
+    ],
+    "category": [
+      {
+        "en": "Hao Zheng",
+        "zh": "郑浩"
+      }
+    ],
+    "repthysymgrp": [
+      {
+        "en": "Pavel Nikitin",
+        "zh": "Pavel Nikitin"
+      }
+    ],
+    "hyppdeconlaw": [
+      {
+        "en": "Tianwen Luo",
+        "zh": "罗天文"
+      }
+    ],
+    "repliealg": [
+      {
+        "en": "Yevgen Makedonskyi",
+        "zh": "Yevgen Makedonskyi"
+      }
+    ],
+    "stringII": [
+      {
+        "en": "Sergio Cecotti",
+        "zh": "Sergio Cecotti"
+      }
+    ],
+    "gaupromaclen": [
+      {
+        "en": "Alexey Zaytsev",
+        "zh": "Alexey Zaytsev"
+      }
+    ],
+    "difmodfomellcuv": [
+      {
+        "en": "Hossein Movasati",
+        "zh": "Hossein Movasati"
+      }
+    ],
+    "beyondstalen": [
+      {
+        "en": "Congwei Song",
+        "zh": "宋丛威"
+      }
+    ],
+    "prostaphy": [
+      {
+        "en": "Yuval Peres",
+        "zh": "Yuval Peres"
+      },
+      {
+        "en": "Senya Shlosman",
+        "zh": "Senya Shlosman"
+      }
+    ],
+    "gabhs": [
+      {
+        "en": "Lars Andersson",
+        "zh": "Lars Andersson"
+      }
+    ],
+    "ModCry": [
+      {
+        "en": "Jintai Ding",
+        "zh": "Jintai Ding"
+      }
+    ],
+    "ModAppClsIntSys": [
+      {
+        "en": "Andrey Tsiganov",
+        "zh": "Andrey Tsiganov"
+      }
+    ],
+    "ArdIsgMod80": [
+      {
+        "en": "Senya Shlosman",
+        "zh": "Senya Shlosman"
+      }
+    ],
+    "BayMacLen": [
+      {
+        "en": "Alexey Zaytsev",
+        "zh": "Alexey Zaytsev"
+      }
+    ],
+    "ModSeqDat": [
+      {
+        "en": "Alexey Zaytsev",
+        "zh": "Alexey Zaytsev"
+      }
+    ],
+    "LogComI": [
+      {
+        "en": "Kazuyuki Tanaka",
+        "zh": "田中一之"
+      }
+    ],
+    "MakChn": [
+      {
+        "en": "Yuval Peres",
+        "zh": "Yuval Peres"
+      }
+    ],
+    "IntParSysLarScaBeh": [
+      {
+        "en": "Tadahisa Funaki",
+        "zh": "舟木 直久"
+      }
+    ],
+    "Finance": [
+      {
+        "en": "Zhen Li",
+        "zh": "李振"
+      }
+    ],
+    "ErgThy": [
+      {
+        "en": "Sixu Liu",
+        "zh": "刘思序"
+      }
+    ],
+    "Bordism": [
+      {
+        "en": "Zheyan Wan",
+        "zh": "万喆彦"
+      }
+    ],
+    "IntHomAlg": [
+      {
+        "en": "Sergei Ivanov",
+        "zh": "Sergei Ivanov"
+      }
+    ],
+    "GraphTheory": [
+      {
+        "en": "Benjamin Sudakov",
+        "zh": "Benjamin Sudakov"
+      }
+    ],
+    "MatHisGeoPer": [
+      {
+        "en": "Lynn Heller",
+        "zh": "Lynn Heller"
+      }
+    ],
+    "MinSur": [
+      {
+        "en": "Sebastian Heller",
+        "zh": "Sebastian Heller"
+      }
+    ],
+    "QuaGrp": [
+      {
+        "en": "Bart Vlaar",
+        "zh": "Bart Vlaar"
+      }
+    ],
+    "ComThmRieGeo": [
+      {
+        "en": "Pengyu Le",
+        "zh": "乐鹏宇"
+      }
+    ],
+    "GeoNumMetDynSysII": [
+      {
+        "en": "Zaijiu Shang",
+        "zh": "尚在久"
+      }
+    ],
+    "StrThyI": [
+      {
+        "en": "Sergio Cecotti",
+        "zh": "Sergio Cecotti"
+      }
+    ],
+    "IntExcGeo": [
+      {
+        "en": "Kotaro Kawai",
+        "zh": "河井公大朗"
+      }
+    ],
+    "QuaRskManII": [
+      {
+        "en": "Qingfu Liu",
+        "zh": "刘庆富"
+      }
+    ],
+    "IntQuaCom": [
+      {
+        "en": "Babak Haghighat",
+        "zh": "Babak Haghighat"
+      }
+    ],
+    "SetOpeClaMot": [
+      {
+        "en": "Nanjun Yang",
+        "zh": "杨南君"
+      }
+    ],
+    "TopAppDatSciI": [
+      {
+        "en": "Jie Wu",
+        "zh": "吴杰"
+      }
+    ],
+    "QuaFouAnaII": [
+      {
+        "en": "Jinsong Wu",
+        "zh": "吴劲松"
+      }
+    ],
+    "AppMacLeaMetSolPDEII": [
+      {
+        "en": "Xiaoming Zhang",
+        "zh": "Xiaoming Zhang"
+      }
+    ],
+    "SpeTopCry": [
+      {
+        "en": "Bei Liang",
+        "zh": "梁蓓"
+      }
+    ],
+    "AlgNatLanPro": [
+      {
+        "en": "Haihua Xie",
+        "zh": "谢海华"
+      }
+    ],
+    "MacEco": [
+      {
+        "en": "Liyan Han",
+        "zh": "韩立岩"
+      }
+    ],
+    "FibBunThy": [
+      {
+        "en": "Jingyan Li",
+        "zh": "李京艳"
+      }
+    ],
+    "PosQuaCryII": [
+      {
+        "en": "Chengdong Tao",
+        "zh": "陶成东"
+      }
+    ],
+    "ConHypGeo": [
+      {
+        "en": "Arnav Tripathy",
+        "zh": "Arnav Tripathy"
+      }
+    ],
+    "ComDisGloGeoStr": [
+      {
+        "en": "Hui Zhao",
+        "zh": "赵辉"
+      }
+    ],
+    "EinEngDerMar": [
+      {
+        "en": "Ke Tang",
+        "zh": "汤珂"
+      }
+    ],
+    "PreSta": [
+      {
+        "en": "Congwei Song",
+        "zh": "宋丛威"
+      }
+    ],
+    "IntPriCoh": [
+      {
+        "en": "Yong-Suk Moon",
+        "zh": "Yong-Suk Moon"
+      }
+    ],
+    "TopRanMatThy": [
+      {
+        "en": "Fan Yang",
+        "zh": "杨帆"
+      }
+    ],
+    "TenNetAlg": [
+      {
+        "en": "Song Cheng",
+        "zh": "程嵩"
+      }
+    ],
+    "FusionIII": [
+      {
+        "en": "Sebastien Palcoux",
+        "zh": "Sebastien Palcoux"
+      }
+    ],
+    "IntHocHom": [
+      {
+        "en": "Chuangqiang Hu",
+        "zh": "胡创强"
+      }
+    ],
+    "IntQuaInfComII": [
+      {
+        "en": "Yu Wang",
+        "zh": "王宇"
+      }
+    ],
+    "KZKZB": [
+      {
+        "en": "Xinxing Tang",
+        "zh": "唐鑫星"
+      }
+    ],
+    "HopAlgTenCat": [
+      {
+        "en": "Yilong Wang",
+        "zh": "王亦龙"
+      }
+    ],
+    "QuvAppMacLea": [
+      {
+        "en": "William Donovan",
+        "zh": "William Donovan"
+      }
+    ],
+    "GraAlg": [
+      {
+        "en": "Hanru Jiang",
+        "zh": "蒋瀚如"
+      }
+    ],
+    "StaThy": [
+      {
+        "en": "Fan Yang",
+        "zh": "杨帆"
+      }
+    ],
+    "deralgdifgeo": [
+      {
+        "en": "Artan Sheshmani",
+        "zh": "Artan Sheshmani"
+      }
+    ],
+    "VirReaTecApp": [
+      {
+        "en": "Yu He",
+        "zh": "何煜"
+      }
+    ],
+    "Pedagogical": [
+      {
+        "en": "Hossein Yavartanoo",
+        "zh": "Hossein Yavartanoo"
+      }
+    ],
+    "3DTopPhaSix": [
+      {
+        "en": "Babak Haghighat",
+        "zh": "Babak Haghighat"
+      }
+    ],
+    "SimHomHomII": [
+      {
+        "en": "Jingyan Li",
+        "zh": "李京艳"
+      }
+    ],
+    "ForSemProLan": [
+      {
+        "en": "Hanru Jiang",
+        "zh": "蒋瀚如"
+      }
+    ],
+    "AppMacLeaMetSolPDE": [
+      {
+        "en": "Xiaoming Zhang",
+        "zh": "Xiaoming Zhang"
+      }
+    ],
+    "Supergravity": [
+      {
+        "en": "Ioannis Papadimitriou",
+        "zh": "Ioannis Papadimitriou"
+      }
+    ],
+    "HomThyI": [
+      {
+        "en": "Jie Wu",
+        "zh": "吴杰"
+      }
+    ],
+    "MotivicCoh": [
+      {
+        "en": "Nanjun Yang",
+        "zh": "杨南君"
+      }
+    ],
+    "AlgModNatLanProII": [
+      {
+        "en": "Haihua Xie",
+        "zh": "谢海华"
+      }
+    ],
+    "FinEngDerMarII": [
+      {
+        "en": "Ke Tang",
+        "zh": "汤珂"
+      }
+    ],
+    "TenNetRep": [
+      {
+        "en": "Song Cheng",
+        "zh": "程嵩"
+      }
+    ],
+    "DefThyComManDGLA": [
+      {
+        "en": "Chuangqiang Hu",
+        "zh": "胡创强"
+      }
+    ],
+    "AlgNumTheory": [
+      {
+        "en": "Yilong Wang",
+        "zh": "王亦龙"
+      }
+    ],
+    "GeoNumMetDynSys": [
+      {
+        "en": "Zaijiu Shang",
+        "zh": "尚在久"
+      }
+    ],
+    "QuaInf": [
+      {
+        "en": "Yu Wang",
+        "zh": "王宇"
+      }
+    ],
+    "CalabiYauAlgGeo": [
+      {
+        "en": "Zhiwei Zheng",
+        "zh": "郑智伟"
+      }
+    ],
+    "PostQuaCry": [
+      {
+        "en": "Chengdong Tao",
+        "zh": "陶成东"
+      }
+    ],
+    "CatGeoQuaMec": [
+      {
+        "en": "William Donovan",
+        "zh": "William Donovan"
+      }
+    ],
+    "FusionII": [
+      {
+        "en": "Sebastien Palcoux",
+        "zh": "Sebastien Palcoux"
+      }
+    ],
+    "StaLeaXYZ": [
+      {
+        "en": "Congwei Song",
+        "zh": "宋丛威"
+      }
+    ],
+    "KZEqu": [
+      {
+        "en": "Xinxing Tang",
+        "zh": "唐鑫星"
+      }
+    ],
+    "HarFunRanWalk": [
+      {
+        "en": "Wai Yeung Lam",
+        "zh": "林伟扬"
+      }
+    ],
+    "ModernCrypto": [
+      {
+        "en": "Jintai Ding",
+        "zh": "Jintai Ding"
+      },
+      {
+        "en": "Bei Liang",
+        "zh": "梁蓓"
+      }
+    ],
+    "QuaFreAna": [
+      {
+        "en": "Jinsong Wu",
+        "zh": "吴劲松"
+      }
+    ],
+    "SelCatThy": [
+      {
+        "en": "Hao Zheng",
+        "zh": "郑浩"
+      }
+    ],
+    "QuaTrading": [
+      {
+        "en": "Qingfu Liu",
+        "zh": "刘庆富"
+      }
+    ],
+    "SimHomHom": [
+      {
+        "en": "Jingyan Li",
+        "zh": "李京艳"
+      }
+    ],
+    "ShaWatEquNumMet": [
+      {
+        "en": "Guoxian Chen",
+        "zh": "陈国贤"
+      }
+    ],
+    "Ising": [
+      {
+        "en": "Jianping Jiang",
+        "zh": "姜建平"
+      }
+    ],
+    "QuaRskMan": [
+      {
+        "en": "Qingfu Liu",
+        "zh": "刘庆富"
+      }
+    ],
+    "TopDefLat": [
+      {
+        "en": "Babak Haghighat",
+        "zh": "Babak Haghighat"
+      }
+    ],
+    "AlgGeoCodHuawei": [
+      {
+        "en": "Chuangqiang Hu",
+        "zh": "胡创强"
+      }
+    ],
+    "FinEngDerMar": [
+      {
+        "en": "Ke Tang",
+        "zh": "汤珂"
+      }
+    ],
+    "SelNeuNetAlg": [
+      {
+        "en": "Xiaoming Zhang",
+        "zh": "Xiaoming Zhang"
+      }
+    ],
+    "ModCatRT": [
+      {
+        "en": "Yilong Wang",
+        "zh": "王亦龙"
+      }
+    ],
+    "FomBlkHolSphSymGraCol": [
+      {
+        "en": "Pengyu Le",
+        "zh": "乐鹏宇"
+      }
+    ],
+    "LatBasCry": [
+      {
+        "en": "Chengdong Tao",
+        "zh": "陶成东"
+      }
+    ],
+    "SymGeoMetHamSys": [
+      {
+        "en": "Zaijiu Shang",
+        "zh": "尚在久"
+      }
+    ],
+    "SelFroTenNet": [
+      {
+        "en": "Song Cheng",
+        "zh": "程嵩"
+      }
+    ],
+    "FudProLan": [
+      {
+        "en": "Hanru Jiang",
+        "zh": "蒋瀚如"
+      }
+    ],
+    "LatThyApp": [
+      {
+        "en": "Zhiwei Zheng",
+        "zh": "郑智伟"
+      }
+    ],
+    "ModCryBlo": [
+      {
+        "en": "Jintai Ding",
+        "zh": "Jintai Ding"
+      },
+      {
+        "en": "Bei Liang",
+        "zh": "梁蓓"
+      }
+    ],
+    "QuaInfQuaCom": [
+      {
+        "en": "Yu Wang",
+        "zh": "王宇"
+      }
+    ],
+    "StaLeaABC": [
+      {
+        "en": "Congwei Song",
+        "zh": "宋丛威"
+      }
+    ],
+    "Fusion": [
+      {
+        "en": "Sebastien Palcoux",
+        "zh": "Sebastien Palcoux"
+      }
+    ],
+    "QFTAnoApp": [
+      {
+        "en": "Ioannis Papadimitriou",
+        "zh": "Ioannis Papadimitriou"
+      }
+    ],
+    "BlkHolPhy": [
+      {
+        "en": "Hossein Yavartanoo",
+        "zh": "Hossein Yavartanoo"
+      }
+    ],
+    "ForMonMapGeo": [
+      {
+        "en": "Laurent La Fuente-Gravy",
+        "zh": "Laurent La Fuente-Gravy"
+      }
+    ],
+    "TenNetMeaLerQuaComAlg": [
+      {
+        "en": "Song Cheng",
+        "zh": "程嵩"
+      }
+    ],
+    "MatModStaSysPlaGra": [
+      {
+        "en": "Ivan Kostov",
+        "zh": "Ivan Kostov"
+      }
+    ],
+    "SolLatModQuaIntSys": [
+      {
+        "en": "Robert Weston",
+        "zh": "Robert Weston"
+      }
+    ],
+    "ClaGerMatLit": [
+      {
+        "en": "Sebastian Heller",
+        "zh": "Sebastian Heller"
+      }
+    ],
+    "EleTheCom": [
+      {
+        "en": "Jiajia Shao",
+        "zh": "邵佳佳"
+      }
+    ]
+  }
+}

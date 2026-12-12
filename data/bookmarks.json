@@ -24,6 +24,24 @@
         }
       },
       {
+        "id": "r-bimsa-local-course-index",
+        "title": {
+          "zh": "课程资源索引（本站整理）",
+          "en": "Course Resource Index · Curated Here"
+        },
+        "url": "bimsa-courses.html",
+        "description": {
+          "zh": "查找公开课程主页、录课与学习资料，支持教师检索和资源筛选。",
+          "en": "Find public course pages, recordings and study materials, with instructor search and resource filters."
+        },
+        "note": "",
+        "types": [
+          "platform"
+        ],
+        "subjects": [],
+        "courses": []
+      },
+      {
         "id": "r072",
         "title": {
           "zh": "历年课程信息",
