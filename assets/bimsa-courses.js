@@ -89,17 +89,30 @@
       if (/未上传\s*0$/.test(recordingNote.textContent.trim())) recordingNote.remove();
       else recordingNote.textContent = recordingNote.textContent.replace('未上传', '未提供');
     }
+    const dateCell = row.cells[4];
+    const dates = dateCell.textContent.trim().match(/^(\d{4}-\d{2}-\d{2})\s*~\s*(\d{4}-\d{2}-\d{2})$/);
+    if (dates) {
+      const start = document.createElement('time'), end = document.createElement('time');
+      start.dateTime = start.textContent = dates[1]; end.dateTime = end.textContent = dates[2];
+      start.className = end.className = 'course-date';
+      dateCell.replaceChildren(start, document.createTextNode(' – '), end);
+    }
     const originalText = row.textContent + ' ' + detail.textContent;
     const teacher = cleanDetails(row, detail); simplifyMaterials(row);
     const hasExtra = Boolean(detail.querySelector('.detail-content').textContent.trim());
     if (!hasExtra) {button.hidden=true; const dash=document.createElement('span'); dash.textContent='—'; row.cells[5].append(dash);}
-    return {row, button, detail, code, teacher, text: (originalText + ' ' + row.textContent).normalize('NFKC').toLocaleLowerCase()};
+    return {row, button, detail, code, teacher, startDate: dates?.[1] || row.cells[4].textContent.match(/\d{4}-\d{2}-\d{2}/)?.[0] || '', text: (originalText + ' ' + row.textContent).normalize('NFKC').toLocaleLowerCase()};
   }).filter(entry => {
     const d = entry.row.dataset;
     const hasRecordedResource = d.video === '1' || d.materials === '1' || d.materialStatus === 'reference';
     if (!hasRecordedResource) { entry.row.remove(); entry.detail.remove(); }
     return hasRecordedResource;
   });
+  // Newest opening dates first; ties retain the original directory order.
+  entries.sort((a, b) => b.startDate.localeCompare(a.startDate));
+  const orderedRows = document.createDocumentFragment();
+  for (const entry of entries) orderedRows.append(entry.row, entry.detail);
+  document.querySelector('#main tbody').append(orderedRows);
   // Change only the rendered catalogue; keep every source HTML record intact.
   document.querySelector('#scope')?.closest('.filter-row').remove();
   document.querySelector('.archive-note')?.remove();
