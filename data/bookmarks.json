@@ -31,8 +31,8 @@
         },
         "url": "bimsa-courses.html",
         "description": {
-          "zh": "查找公开课程主页、录课与学习资料，支持教师检索和资源筛选。",
-          "en": "Find public course pages, recordings and study materials, with instructor search and resource filters."
+          "zh": "按中英文课名、课程代码及资源情况，查找课程主页、录课与学习资料。资料核对于 2026-12-11。",
+          "en": "Search course pages, lecture recordings and materials by title, code and resource availability. Source pages checked on 11 December 2026."
         },
         "note": "",
         "types": [
@@ -220,8 +220,1331 @@
         "courses": []
       }
     ],
-    "school": "",
+    "school": {
+      "zh": "密歇根大学（荣休教授）",
+      "en": "University of Michigan (Professor Emeritus)"
+    },
     "editedAt": "2026-12-11"
+  },
+  {
+    "id": "e018",
+    "name": "李思",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "清华大学",
+      "en": "Tsinghua University"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r020",
+        "title": {
+          "zh": "代数拓扑译稿",
+          "en": "Algebraic Topology Translation"
+        },
+        "url": "https://www.bananaspace.org/wiki/%E8%AE%B2%E4%B9%89:%E4%BB%A3%E6%95%B0%E6%8B%93%E6%89%91",
+        "description": "",
+        "note": "",
+        "types": [
+          "person",
+          "notes"
+        ],
+        "subjects": [],
+        "courses": []
+      },
+      {
+        "id": "r058",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "https://sili-math.github.io/",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e019",
+    "name": "Bert Guillou",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "肯塔基大学",
+      "en": "University of Kentucky"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r022",
+        "title": {
+          "zh": "教学页面",
+          "en": "Teaching"
+        },
+        "url": "https://www.ms.uky.edu/~guillou/teaching.html",
+        "description": "",
+        "note": "",
+        "types": [
+          "person",
+          "notes"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e021",
+    "name": "Matthew Emerton",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "芝加哥大学",
+      "en": "University of Chicago"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r024",
+        "title": {
+          "zh": "研究与学习讨论",
+          "en": "Research and Learning Discussions"
+        },
+        "url": "http://www.math.uchicago.edu/~emerton/research.html#students",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      },
+      {
+        "id": "r-emerton-home",
+        "title": {
+          "zh": "个人主页与身份介绍",
+          "en": "Homepage and Profile"
+        },
+        "url": "https://www.math.uchicago.edu/~emerton/",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e025",
+    "name": "Johannes Anschütz",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "巴黎萨克雷大学（奥赛数学研究所）",
+      "en": "Université Paris-Saclay (Institut de Mathématiques d’Orsay)"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r029",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "https://janschuetz.perso.math.cnrs.fr/",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e033",
+    "name": "陶哲轩",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "加利福尼亚大学洛杉矶分校",
+      "en": "University of California, Los Angeles"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r038",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "https://www.math.ucla.edu/~tao/",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e034",
+    "name": "朱凯",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": "",
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r039",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "https://mmkaymath.github.io/KaiZhu2003.github.io/portfolio/portfolio-1/",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e037",
+    "name": "楼红卫",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "复旦大学",
+      "en": "Fudan University"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r043",
+        "title": {
+          "zh": "B站课程视频",
+          "en": "Bilibili Course Videos"
+        },
+        "url": "https://space.bilibili.com/3494376705624131",
+        "description": "",
+        "note": "",
+        "types": [
+          "person",
+          "video"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e038",
+    "name": "梁永祺",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "中国科学技术大学",
+      "en": "University of Science and Technology of China"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r044",
+        "title": {
+          "zh": "教学资料",
+          "en": "Teaching Materials"
+        },
+        "url": "http://staff.ustc.edu.cn/~yqliang/files/teaching.htm",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      },
+      {
+        "id": "r045",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "https://faculty.ustc.edu.cn/yqliang/index.jsp",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e039",
+    "name": "李文威",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "北京大学",
+      "en": "Peking University"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r046",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "https://www.wwli.asia/index.php/zh/",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e040",
+    "name": "盛茂",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "中国科学技术大学",
+      "en": "University of Science and Technology of China"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r047",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "http://staff.ustc.edu.cn/~msheng/",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e041",
+    "name": "郑维喆",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "中国科学院数学与系统科学研究院（晨兴数学中心）",
+      "en": "AMSS, Chinese Academy of Sciences (Morningside Center of Mathematics)"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r048",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "https://server.mcm.ac.cn/~zheng/archive.html?lang=zh",
+        "description": "",
+        "note": "",
+        "types": [
+          "person",
+          "notes"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e043",
+    "name": "熊锐",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": "",
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r050",
+        "title": {
+          "zh": "数学博客",
+          "en": "Mathematics Blog"
+        },
+        "url": "https://www.cnblogs.com/XiongRuiMath",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e044",
+    "name": "宗语轩",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": "",
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r051",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "http://home.ustc.edu.cn/~zyx240014/",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e045",
+    "name": "李逸",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "东南大学（丘成桐中心兼职任职）",
+      "en": "Southeast University (part-time appointment at the Shing-Tung Yau Center)"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r052",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "https://math.seu.edu.cn/ly/list.htm",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e046",
+    "name": "梅加强",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "南京大学",
+      "en": "Nanjing University"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r053",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "http://maths.nju.edu.cn/~meijq/",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e047",
+    "name": "杨文元",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "北京大学",
+      "en": "Peking University"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r054",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "http://faculty.bicmr.pku.edu.cn/~wyang/",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      },
+      {
+        "id": "r093",
+        "title": {
+          "zh": "几何群论课程（2023）",
+          "en": "Geometric Group Theory (2023)"
+        },
+        "url": "http://faculty.bicmr.pku.edu.cn/~wyang/ggt/2023.html",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e048",
+    "name": "肖梁",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "北京大学",
+      "en": "Peking University"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r055",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "http://faculty.bicmr.pku.edu.cn/~lxiao/",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e049",
+    "name": "陈小伍",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "中国科学技术大学",
+      "en": "University of Science and Technology of China"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r056",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "http://home.ustc.edu.cn/~xwchen/",
+        "description": "",
+        "note": "",
+        "types": [
+          "person",
+          "notes"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e050",
+    "name": "刘毅",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "北京大学",
+      "en": "Peking University"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r057",
+        "title": {
+          "zh": "课程页面",
+          "en": "Courses"
+        },
+        "url": "http://scholar.pku.edu.cn/liuyi/classes",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e051",
+    "name": "袁海荣",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "华东师范大学",
+      "en": "East China Normal University"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r059",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "https://math.ecnu.edu.cn/~hryuan/intro_c.html?language=1&id=137",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e052",
+    "name": "郭经纬",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "中国科学技术大学",
+      "en": "University of Science and Technology of China"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r060",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "https://math-jwguo.github.io/index_ch.html",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e054",
+    "name": "John Milnor",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "纽约州立大学石溪分校",
+      "en": "Stony Brook University"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r062",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "https://www.math.stonybrook.edu/~jack/",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e055",
+    "name": "Allen Hatcher",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "康奈尔大学（荣休教授）",
+      "en": "Cornell University (Professor Emeritus)"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r063",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "https://pi.math.cornell.edu/~hatcher/",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e056",
+    "name": "Peter Webb",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "明尼苏达大学双城分校",
+      "en": "University of Minnesota, Twin Cities"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r064",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "https://www-users.cse.umn.edu/~webb/",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e057",
+    "name": "Sidney A. Morris",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "澳大利亚联邦大学（荣休教授）；拉筹伯大学（兼职教授）",
+      "en": "Federation University Australia (Emeritus Professor); La Trobe University (Adjunct Professor)"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r065",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "https://www.sidneymorris.net/",
+        "description": {
+          "zh": "《Topology Without Tears》作者；研究兴趣主要为拓扑群与拓扑学。",
+          "en": "Author of Topology Without Tears; research interests include topological groups and topology."
+        },
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      },
+      {
+        "id": "r-morris-topology-without-tears",
+        "title": {
+          "zh": "Topology Without Tears · 教材与配套视频",
+          "en": "Topology Without Tears · Book and Videos"
+        },
+        "url": "https://topologywithouttears.net/",
+        "description": {
+          "zh": "作者提供的拓扑学教材，附部分译本及配套短视频。",
+          "en": "The author’s topology text, with partial translations and supplementary short videos."
+        },
+        "note": "",
+        "types": [
+          "person",
+          "notes",
+          "video"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e058",
+    "name": "Constantin Teleman",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "加利福尼亚大学伯克利分校",
+      "en": "University of California, Berkeley"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r066",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "https://math.berkeley.edu/~teleman/",
+        "description": "",
+        "note": "",
+        "types": [
+          "person",
+          "notes"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e059",
+    "name": "Jason Cantarella",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "佐治亚大学",
+      "en": "University of Georgia"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r067",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "https://jasoncantarella.com/wordpress/",
+        "description": "",
+        "note": "",
+        "types": [
+          "person",
+          "notes"
+        ],
+        "subjects": [],
+        "courses": []
+      },
+      {
+        "id": "r-cantarella-faculty",
+        "title": {
+          "zh": "大学官方教师页",
+          "en": "University Faculty Profile"
+        },
+        "url": "https://www.math.uga.edu/directory/people/jason-cantarella",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e060",
+    "name": "Keith Conrad",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "康涅狄格大学",
+      "en": "University of Connecticut"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r068",
+        "title": {
+          "zh": "专题讲义",
+          "en": "Expository Notes"
+        },
+        "url": "https://kconrad.math.uconn.edu/blurbs/",
+        "description": "",
+        "note": "",
+        "types": [
+          "person",
+          "notes"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e061",
+    "name": "Charles Rezk",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "伊利诺伊大学厄巴纳－香槟分校",
+      "en": "University of Illinois Urbana-Champaign"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r069",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "https://rezk.web.illinois.edu/",
+        "description": "",
+        "note": "",
+        "types": [
+          "person",
+          "notes"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e062",
+    "name": "Stefan Friedl",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "雷根斯堡大学",
+      "en": "University of Regensburg"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r070",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "https://friedl.app.uni-regensburg.de/index.html",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      },
+      {
+        "id": "r071",
+        "title": {
+          "zh": "拓扑学笔记",
+          "en": "Topology Notes"
+        },
+        "url": "https://friedl.app.uni-regensburg.de/topologynotes.html",
+        "description": "",
+        "note": "",
+        "types": [
+          "person",
+          "notes"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e064",
+    "name": "向禹",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": "",
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r075",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "https://yuxtech.club/",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e065",
+    "name": "Sheldon Axler",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "旧金山州立大学（荣休教授）",
+      "en": "San Francisco State University (Professor Emeritus)"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r076",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "https://www.axler.net/",
+        "description": {
+          "zh": "《Linear Algebra Done Right》作者；主页汇集教材、配套视频与其他著作入口。",
+          "en": "Author of Linear Algebra Done Right; the homepage links to his textbooks, accompanying videos, and other works."
+        },
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      },
+      {
+        "id": "r-axler-linear-algebra-done-right",
+        "title": {
+          "zh": "Linear Algebra Done Right · 教材与配套视频",
+          "en": "Linear Algebra Done Right · Book and Videos"
+        },
+        "url": "https://linear.axler.net/",
+        "description": {
+          "zh": "第四版开放获取，提供作者发布的电子版、勘误及配套视频入口。",
+          "en": "The fourth edition is open access, with author-provided electronic editions, errata, and accompanying video links."
+        },
+        "note": "",
+        "types": [
+          "person",
+          "notes",
+          "video"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e066",
+    "name": "William F. Trench",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "三一大学（生前任职；已故荣休教授）",
+      "en": "Trinity University (late Professor Emeritus)"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r078",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "http://ramanujan.math.trinity.edu/wtrench/index.shtml",
+        "description": "",
+        "note": "",
+        "types": [
+          "person",
+          "notes"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e067",
+    "name": "Andreas Gathmann",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "莱茵兰－普法尔茨工业大学（RPTU）",
+      "en": "RPTU Kaiserslautern-Landau"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r079",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "https://math.rptu.de/en/wgs/agag/people/head/gathmann",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      },
+      {
+        "id": "r080",
+        "title": {
+          "zh": "课程讲义与录课",
+          "en": "Course Notes and Recordings"
+        },
+        "url": "https://agag-gathmann.math.rptu.de/en/notes.php",
+        "description": "",
+        "note": "",
+        "types": [
+          "person",
+          "notes",
+          "video"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e068",
+    "name": "Alexander Gorodnik",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "苏黎世大学",
+      "en": "University of Zurich"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r081",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "https://www.math.uzh.ch/gorodnik/index.html",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      },
+      {
+        "id": "r082",
+        "title": {
+          "zh": "课程页面",
+          "en": "Teaching"
+        },
+        "url": "https://www.math.uzh.ch/gorodnik/teaching.html",
+        "description": "",
+        "note": "",
+        "types": [
+          "person",
+          "notes"
+        ],
+        "subjects": [],
+        "courses": []
+      },
+      {
+        "id": "r083",
+        "title": {
+          "zh": "李群、李代数及其表示",
+          "en": "Lie Groups, Lie Algebras and Representations"
+        },
+        "url": "https://www.math.uzh.ch/gorodnik/lg17/index.html",
+        "description": "",
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e-curtis-mcmullen",
+    "name": "Curtis T. McMullen",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "哈佛大学",
+      "en": "Harvard University"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r-mcmullen-home",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "https://people.math.harvard.edu/~ctm/",
+        "description": {
+          "zh": "哈佛大学教授；主页提供历年课程、研究论文、专题讲演与视频入口。",
+          "en": "Harvard professor; links to past courses, papers, expository lectures, and videos."
+        },
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      },
+      {
+        "id": "r-mcmullen-courses",
+        "title": {
+          "zh": "历年课程",
+          "en": "Past Courses"
+        },
+        "url": "https://people.math.harvard.edu/~ctm/courses.html",
+        "description": {
+          "zh": "涵盖复分析、黎曼曲面、实分析、拓扑及几何与动力系统等课程，按年份列出各课程页面。",
+          "en": "Course pages arranged by year, including complex analysis, Riemann surfaces, real analysis, topology, geometry, and dynamics."
+        },
+        "note": "",
+        "types": [
+          "person",
+          "notes"
+        ],
+        "subjects": [],
+        "courses": []
+      },
+      {
+        "id": "r-mcmullen-expositions",
+        "title": {
+          "zh": "专题讲演与视频",
+          "en": "Research Expositions and Videos"
+        },
+        "url": "https://people.math.harvard.edu/~ctm/expositions/index.html",
+        "description": {
+          "zh": "汇集专题报告、部分报告讲稿及视频，涉及动力系统、模空间、几何与数学史等内容。",
+          "en": "Expository talks, selected slides and videos on dynamics, moduli spaces, geometry, and mathematical history."
+        },
+        "note": "",
+        "types": [
+          "person",
+          "notes",
+          "video"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e-christian-schnell",
+    "name": "Christian Schnell",
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "纽约州立大学石溪分校",
+      "en": "Stony Brook University"
+    },
+    "editedAt": "2026-12-11",
+    "resources": [
+      {
+        "id": "r-schnell-home",
+        "title": {
+          "zh": "个人主页",
+          "en": "Personal Homepage"
+        },
+        "url": "https://ftp.math.sunysb.edu/~cschnell/",
+        "description": {
+          "zh": "研究方向为复代数簇的几何与拓扑，侧重 Hodge 理论及混合 Hodge 模；主页设有论文与讲义栏目。",
+          "en": "Research on the geometry and topology of complex algebraic varieties, focusing on Hodge theory and mixed Hodge modules; the homepage includes papers and lecture notes."
+        },
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      },
+      {
+        "id": "r-schnell-home-alternate",
+        "title": {
+          "zh": "个人主页（另一入口）",
+          "en": "Personal Homepage (Alternate Address)"
+        },
+        "url": "https://www.math.stonybrook.edu/~cschnell/",
+        "description": {
+          "zh": "同一学者主页的另一域名入口。Lecture Notes 栏目提供复流形、Abel 簇、代数 D-模、基础拓扑等课程讲义。",
+          "en": "An alternate address for the same homepage. The Lecture Notes section includes courses on complex manifolds, abelian varieties, algebraic D-modules, and basic topology."
+        },
+        "note": "",
+        "types": [
+          "person",
+          "notes"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
   },
   {
     "id": "e-mineru",
