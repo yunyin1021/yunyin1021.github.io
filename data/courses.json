@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "mode": "public",
+  "categories": [
+    {
+      "id": "algebra",
+      "name": {
+        "zh": "代数、数论与组合",
+        "en": "Algebra, Number Theory & Combinatorics"
+      }
+    },
+    {
+      "id": "analysis",
+      "name": {
+        "zh": "分析、方程与概率",
+        "en": "Analysis, Equations & Probability"
+      }
+    },
+    {
+      "id": "geometry",
+      "name": {
+        "zh": "几何与拓扑",
+        "en": "Geometry & Topology"
+      }
+    },
+    {
+      "id": "applied",
+      "name": {
+        "zh": "计算与应用数学",
+        "en": "Computational & Applied Mathematics"
+      }
+    },
+    {
+      "id": "language",
+      "name": {
+        "zh": "集合、逻辑与范畴",
+        "en": "Sets, Logic & Categories"
+      }
+    },
+    {
+      "id": "physics",
+      "name": {
+        "zh": "物理与数学物理",
+        "en": "Physics & Mathematical Physics"
+      }
+    },
+    {
+      "id": "history",
+      "name": {
+        "zh": "数学史",
+        "en": "History of Mathematics"
+      }
+    }
+  ],
+  "courses": [
+    {
+      "id": "bimsa-algebraic-curves-wu-2026",
+      "title": {
+        "zh": "代数曲线",
+        "en": "Algebraic Curves"
+      },
+      "subtitle": {
+        "zh": "以 Fulton《代数曲线》为主线，介绍代数曲线与代数几何基础。",
+        "en": "An introduction to algebraic curves and algebraic geometry following Fulton’s Algebraic Curves."
+      },
+      "category": "algebra",
+      "tags": [
+        "代数几何",
+        "代数曲线"
+      ],
+      "sections": {
+        "teacher": {
+          "value": {
+            "zh": "吴冬生 · BIMSA",
+            "en": "Dongsheng Wu · BIMSA"
+          }
+        },
+        "courseTime": {
+          "value": {
+            "zh": "2026 年春季 · 2026-03-10 至 2026-06-02",
+            "en": "Spring 2026 · March 10–June 2, 2026"
+          }
+        },
+        "textbooks": {
+          "value": [
+            {
+              "title": "William Fulton · Algebraic Curves: An Introduction to Algebraic Geometry",
+              "url": "",
+              "note": ""
+            }
+          ]
+        },
+        "scope": {
+          "value": {
+            "zh": "仿射与射影代数簇、Hilbert 基定理与零点定理、平面曲线、相交理论、Bézout 定理、除子、微分、亏格与 Riemann–Roch 定理。",
+            "en": "Affine and projective varieties; Hilbert’s basis theorem and Nullstellensatz; plane curves, intersection theory, Bézout’s theorem, divisors, differentials, genus and Riemann–Roch."
+          }
+        },
+        "prerequisites": {
+          "value": {
+            "zh": "抽象代数基础（环、理想、域与模）；Galois 理论、拓扑与复分析背景有助于学习。",
+            "en": "Abstract algebra (rings, ideals, fields and modules); familiarity with Galois theory, topology and complex analysis is helpful."
+          }
+        },
+        "videos": {
+          "value": [
+            {
+              "title": {
+                "zh": "课程主页与录课",
+                "en": "Course page and recordings"
+              },
+              "url": "https://bimsa.net/activity/AlgCur1/",
+              "note": {
+                "zh": "课程页同时提供录课与讲义入口。",
+                "en": "The course page also provides lecture notes."
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ustc-commutative-algebra-shentu-2022",
+      "title": {
+        "zh": "交换代数",
+        "en": "Commutative Algebra"
+      },
+      "subtitle": {
+        "zh": "从环、理想与模出发，学习交换代数的基本概念与方法。",
+        "en": "Foundations of commutative algebra, beginning with rings, ideals and modules."
+      },
+      "category": "algebra",
+      "tags": [
+        "交换代数",
+        "环论",
+        "模论"
+      ],
+      "sections": {
+        "teacher": {
+          "value": {
+            "zh": "申屠钧超 · 中国科学技术大学",
+            "en": "Junchao Shentu · University of Science and Technology of China"
+          }
+        },
+        "courseTime": {
+          "value": {
+            "zh": "2022 年秋季",
+            "en": "Fall 2022"
+          }
+        },
+        "scope": {
+          "value": {
+            "zh": "环与理想、中国剩余定理、模论基础、Nakayama 引理、Hom 函子与正合性等。",
+            "en": "Rings and ideals, the Chinese remainder theorem, modules, Nakayama’s lemma, Hom functors and exactness."
+          }
+        },
+        "videos": {
+          "value": [
+            {
+              "title": {
+                "zh": "录课目录 · 孙天阳前辈分享",
+                "en": "Recording directory · shared by Tianyang Sun"
+              },
+              "url": "https://tysunseven.github.io/video/Commutative_Algebra_2022F_ShentuJunchao.html",
+              "note": {
+                "zh": "课程链接由孙天阳前辈整理分享。",
+                "en": "Course links compiled and shared by Tianyang Sun."
+              }
+            }
+          ]
+        },
+        "notes": {
+          "value": [
+            {
+              "title": {
+                "zh": "个人笔记",
+                "en": "My course notes"
+              },
+              "url": "",
+              "note": {
+                "zh": "暂未重排完。",
+                "en": "Retypesetting is not yet complete."
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

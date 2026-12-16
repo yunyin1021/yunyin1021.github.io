@@ -6,9 +6,10 @@ let mottoIndex = 0;
 let quoteFadeTimer;
 const quoteInterval = Math.max(5, Number(c.mottoIntervalSeconds) || 10) * 1000;
 const pages = [
- ['about','关于','About','认识雲隐','A little about me'],
+ ['about','关于','About','一点自述与近况','A few words about me and recent updates'],
  ['research','研究兴趣','Research','在数学中探索','Questions & interests'],
  ['notes','数学讲义','Lecture Notes','学习与记录','Learning & writing'],
+ ['courses','课程研习','Course Studies','课程、笔记与学习记录','Courses, notes & reflections'],
  ['bookmarks','链接收藏','Bookmarks','学习途中积累的资源与链接，供查阅与参考。','Resources and links collected along the way, for reference and further reading.'],
  ['workshop','数学工坊','Math Workshop','程序与小工具','Programs & little tools']
 ];
