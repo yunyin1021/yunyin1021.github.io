@@ -45,7 +45,7 @@ function render() {
  } else {
  let body = '';
  if(page === 'about') body = `<div class="content-row"><p>${esc(t(c.about))}</p></div><h2>${tr('联系方式','Contact')}</h2>${socials()}`;
- if(page === 'research') body = c.interests.map((r,i)=>`<div class="content-row"><span class="section-label">0${i+1}</span><h2>${esc(t(r))}</h2>${lang==='zh'?`<p>${esc(r.en)}</p>`:''}</div>`).join('');
+ if(page === 'research') body = `<div class="content-row"><p>${esc(t(c.researchIntro))}</p></div>`;
  if(['notes','bookmarks','workshop'].includes(page)) {
  const items = c[page] || [];
  body = items.length ? items.map(r=>`<article class="content-row"><h2>${esc(t(r.title))}</h2>${r.category?`<small>${esc(t(r.category))}</small>`:''}<p>${esc(t(r.description))}</p>${Array.isArray(r.links)&&r.links.length?`<div class="workshop-actions">${r.links.filter(link=>url(link.url)).map(link=>anchor(url(link.url),esc(t(link.label))+' ↗')).join('')}</div>`:url(r.url)?anchor(url(r.url),tr('打开','Open')+' ↗'):''}${url(r.tex)?' · '+anchor(url(r.tex),'TeX'):''}${url(r.source)?' · '+anchor(url(r.source),tr('源代码','Source')):''}</article>`).join('') : `<div class="empty">${({notes:tr('讲义正在整理，稍后在这里分享 PDF 与 TeX 文件。','Lecture notes are being organized. PDF and TeX files will appear here.'),bookmarks:tr('这里将收藏学者主页、讲义资源，以及朋友与合作者的主页。链接待补充。','A collection of academic homepages, learning resources, friends, and collaborators. Links to follow.'),workshop:tr('这里将展示自制程序与科研辅助小工具。作品待补充。','A home for personal programs and research tools. Projects to follow.')})[page]}</div>`;

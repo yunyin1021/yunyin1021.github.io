@@ -39,24 +39,10 @@ window.SITE_CONFIG = {
     "zh": "欢迎来到我的数学个人主页。这里用于记录数学学习、研究和个人笔记。",
     "en": "Welcome to my mathematical homepage, a space for learning, research, and personal notes."
   },
-  "interests": [
-    {
-      "zh": "代数几何",
-      "en": "Algebraic Geometry"
-    },
-    {
-      "zh": "双有理几何",
-      "en": "Birational Geometry"
-    },
-    {
-      "zh": "交换代数",
-      "en": "Commutative Algebra"
-    },
-    {
-      "zh": "同调代数",
-      "en": "Homological Algebra"
-    }
-  ],
+  "researchIntro": {
+      "zh": "目前的研究方向为代数几何，也希望在学习之余，逐渐了解数学的其他分支。",
+      "en": "My current research focuses on algebraic geometry, and I hope to gradually explore other branches of mathematics alongside my studies."
+  },
   "notes": [],
   "bookmarks": [],
   "workshop": [
