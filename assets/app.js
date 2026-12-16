@@ -9,7 +9,7 @@ const pages = [
  ['about','关于','About','认识雲隐','A little about me'],
  ['research','研究兴趣','Research','在数学中探索','Questions & interests'],
  ['notes','数学讲义','Lecture Notes','学习与记录','Learning & writing'],
- ['bookmarks','链接收藏','Bookmarks','值得重访的地方','Places to return to'],
+ ['bookmarks','链接收藏','Bookmarks','学习途中积累的资源与链接，供查阅与参考。','Resources and links collected along the way, for reference and further reading.'],
  ['workshop','数学工坊','Math Workshop','程序与小工具','Programs & little tools']
 ];
 let lang = 'zh';
