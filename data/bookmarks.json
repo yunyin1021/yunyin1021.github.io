@@ -1547,6 +1547,41 @@
     ]
   },
   {
+    "id": "e-hao-feng",
+    "name": {
+      "zh": "郝峰",
+      "en": "Feng Hao"
+    },
+    "kind": "person",
+    "description": "",
+    "note": "",
+    "school": {
+      "zh": "山东大学",
+      "en": "Shandong University"
+    },
+    "editedAt": "2026-12-23",
+    "resources": [
+      {
+        "id": "r-hao-feng-home",
+        "title": {
+          "zh": "学术主页",
+          "en": "Academic Homepage"
+        },
+        "url": "https://faculty.sdu.edu.cn/haofeng1/zh_CN/index.htm",
+        "description": {
+          "zh": "研究方向为代数几何，主要涉及代数簇的拓扑、Hodge 理论与代数簇分类；主页提供个人简介及研究信息。",
+          "en": "Research in algebraic geometry, focusing on the topology of algebraic varieties, Hodge theory and classification; the homepage provides biographical and research information."
+        },
+        "note": "",
+        "types": [
+          "person"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
     "id": "e-mineru",
     "name": "MinerU",
     "kind": "tool",
