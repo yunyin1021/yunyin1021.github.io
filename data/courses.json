@@ -54,6 +54,53 @@
   ],
   "courses": [
     {
+      "id": "nankai-abstract-algebra-gu-pei",
+      "title": {
+        "zh": "抽象代数",
+        "en": "Abstract Algebra"
+      },
+      "subtitle": {
+        "zh": "群、环与域等代数结构的基本理论。",
+        "en": "An introduction to algebraic structures, including groups, rings and fields."
+      },
+      "category": "algebra",
+      "tags": [
+        "抽象代数",
+        "群论",
+        "环论",
+        "域论"
+      ],
+      "sections": {
+        "teacher": {
+          "value": {
+            "zh": "顾沛 · 南开大学",
+            "en": "Gu Pei · Nankai University"
+          }
+        },
+        "scope": {
+          "value": {
+            "zh": "群与同态、环与理想、模、域扩张等。",
+            "en": "Groups and homomorphisms, rings and ideals, modules, and field extensions."
+          }
+        },
+        "videos": {
+          "value": [
+            {
+              "title": {
+                "zh": "B站录课合集",
+                "en": "Bilibili recording collection"
+              },
+              "url": "https://www.bilibili.com/video/BV1qG4y1B74U/",
+              "note": {
+                "zh": "网络分享版本，发布者：欧拉的费米子。",
+                "en": "Shared online by 欧拉的费米子."
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "bimsa-algebraic-curves-wu-2026",
       "title": {
         "zh": "代数曲线",
