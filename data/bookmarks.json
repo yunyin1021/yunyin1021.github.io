@@ -1630,6 +1630,36 @@
     ]
   },
   {
+    "id": "e-djvu2pdf",
+    "name": "DjVu2PDF",
+    "kind": "tool",
+    "description": {
+      "zh": "DjVu 转 PDF 在线工具。",
+      "en": "Online DjVu-to-PDF converter."
+    },
+    "note": "",
+    "resources": [
+      {
+        "id": "r-djvu2pdf-converter",
+        "title": {
+          "zh": "DjVu 转 PDF",
+          "en": "DjVu to PDF"
+        },
+        "url": "https://djvu2pdf.com/zh/",
+        "description": {
+          "zh": "将 DjVu 格式的扫描书籍或文档转换为 PDF，便于使用常见 PDF 阅读器查看；支持批量转换。",
+          "en": "Convert scanned books or documents from DjVu to PDF for use with standard PDF readers. Supports batch conversion."
+        },
+        "note": "",
+        "types": [
+          "tool"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
     "id": "e-annas-archive",
     "name": {
       "zh": "安娜的档案",
