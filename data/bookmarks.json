@@ -1586,8 +1586,8 @@
     "name": "MinerU",
     "kind": "tool",
     "description": {
-      "zh": "扫描版文档识别与解析工具。",
-      "en": "OCR and parsing for scanned documents."
+      "zh": "扫描文档识别与公式提取。",
+      "en": "Scanned-document OCR and formula extraction."
     },
     "note": "",
     "resources": [
@@ -1631,20 +1631,20 @@
   },
   {
     "id": "e-djvu2pdf",
-    "name": "DjVu2PDF",
+    "name": {
+      "zh": "DjVu 转 PDF",
+      "en": "DjVu to PDF"
+    },
     "kind": "tool",
     "description": {
-      "zh": "DjVu 转 PDF 在线工具。",
-      "en": "Online DjVu-to-PDF converter."
+      "zh": "扫描书籍与文档的格式转换工具。",
+      "en": "Format conversion for scanned books and documents."
     },
     "note": "",
     "resources": [
       {
         "id": "r-djvu2pdf-converter",
-        "title": {
-          "zh": "DjVu 转 PDF",
-          "en": "DjVu to PDF"
-        },
+        "title": "DjVu2PDF",
         "url": "https://djvu2pdf.com/zh/",
         "description": {
           "zh": "将 DjVu 格式的扫描书籍或文档转换为 PDF，便于使用常见 PDF 阅读器查看；支持批量转换。",
@@ -1653,6 +1653,40 @@
         "note": "",
         "types": [
           "tool"
+        ],
+        "subjects": [],
+        "courses": []
+      }
+    ]
+  },
+  {
+    "id": "e-mathtranslations",
+    "name": {
+      "zh": "数译",
+      "en": "Math Translations"
+    },
+    "kind": "website",
+    "description": {
+      "zh": "数学译本、讲义与中英术语资源。",
+      "en": "Mathematics translations, lecture notes and bilingual terminology."
+    },
+    "note": "",
+    "resources": [
+      {
+        "id": "r-mathtranslations-home",
+        "title": {
+          "zh": "数译 · 数学资料社区",
+          "en": "Math Translations · Mathematics Resources"
+        },
+        "url": "https://mathtranslations.org",
+        "description": {
+          "zh": "收录数学书籍译本与课程讲义，提供中英数学术语查询、资料版本记录和勘误交流。",
+          "en": "Browse mathematics book translations and lecture notes, look up Chinese–English mathematical terms, and follow resource versions and community errata."
+        },
+        "note": "",
+        "types": [
+          "platform",
+          "notes"
         ],
         "subjects": [],
         "courses": []
